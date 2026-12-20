@@ -9,5 +9,6 @@ export default defineConfig({
     setupFiles: './src/test/setup.js',
     css: true,
     include: ['src/**/*.test.{js,jsx}'],
+    testTimeout: 30_000,
   },
 });

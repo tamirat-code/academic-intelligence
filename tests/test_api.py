@@ -79,6 +79,9 @@ class LocalASGIClient:
     def post(self, url: str, **kwargs):
         return self._request("POST", url, **kwargs)
 
+    def options(self, url: str, **kwargs):
+        return self._request("OPTIONS", url, **kwargs)
+
 
 @pytest.fixture
 def client():
