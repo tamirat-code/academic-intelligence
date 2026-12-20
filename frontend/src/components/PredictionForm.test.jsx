@@ -29,6 +29,7 @@ function fillAdmissionForm(container) {
     fillCurrentStage(container);
     if (index < stages.length - 1) fireEvent.click(container.querySelector('.form-footer .button-primary'));
   }
+  fireEvent.click(screen.getByRole('button', { name: /review assessment/i }));
 }
 
 const result = {
@@ -55,10 +56,12 @@ describe('PredictionForm', () => {
     const onPredict = vi.fn(() => new Promise((resolve) => { resolvePrediction = resolve; }));
     const { container } = render(<PredictionForm scenario="admission" config={FORM_CONFIG.admission} metadata={makeMetadata(FORM_CONFIG.admission)} apiReady onPredict={onPredict} />);
     fillAdmissionForm(container);
-    fireEvent.click(screen.getByRole('button', { name: /submit for research prediction/i }));
-    expect(screen.getByRole('button', { name: /requesting prediction/i })).toBeDisabled();
+    expect(screen.getByRole('heading', { name: 'Review your information' })).toBeInTheDocument();
+    expect(container.querySelector('.review-privacy')).toHaveTextContent('This interface does not collect student names or IDs.');
+    fireEvent.click(screen.getByRole('button', { name: /run research prediction/i }));
+    expect(screen.getByRole('button', { name: /preparing assessment/i })).toBeDisabled();
     resolvePrediction(result);
-    await screen.findByText('Prediction returned');
+    await screen.findByText('Assessment report');
     expect(onPredict).toHaveBeenCalledTimes(1);
     const sent = onPredict.mock.calls[0][0];
     expect(Object.keys(sent)).toHaveLength(24);
@@ -73,7 +76,7 @@ describe('PredictionForm', () => {
     const { container } = render(<PredictionForm scenario="admission" config={FORM_CONFIG.admission} metadata={makeMetadata(FORM_CONFIG.admission)} apiReady onPredict={onPredict} />);
     fillAdmissionForm(container);
     const savedValue = '2';
-    fireEvent.click(screen.getByRole('button', { name: /submit for research prediction/i }));
+    fireEvent.click(screen.getByRole('button', { name: /run research prediction/i }));
     await waitFor(() => expect(screen.getByRole('alert')).toHaveTextContent('API validation failed.'));
     fireEvent.click(screen.getByRole('button', { name: /previous section/i }));
     fireEvent.click(screen.getByRole('button', { name: /previous section/i }));
@@ -87,7 +90,19 @@ describe('PredictionForm', () => {
       fillCurrentStage(container);
       fireEvent.click(container.querySelector('.form-footer .button-primary'));
     }
-    expect(screen.getByRole('button', { name: /submit for research prediction/i })).toBeDisabled();
+    fillCurrentStage(container);
+    fireEvent.click(screen.getByRole('button', { name: /review assessment/i }));
+    expect(screen.getByRole('button', { name: /run research prediction/i })).toBeDisabled();
     expect(screen.getByText(/Prediction service unavailable/)).toBeInTheDocument();
+  });
+
+  it('lets an advisor review and edit values before submission', () => {
+    const { container } = render(<PredictionForm scenario="admission" config={FORM_CONFIG.admission} metadata={makeMetadata(FORM_CONFIG.admission)} apiReady onPredict={vi.fn()} />);
+    fillAdmissionForm(container);
+    expect(screen.getByRole('heading', { name: 'Review your information' })).toBeInTheDocument();
+    expect(screen.getAllByText('Academic and financial context').length).toBeGreaterThan(0);
+    fireEvent.click(screen.getAllByRole('button', { name: 'Edit section' })[0]);
+    expect(screen.getByRole('heading', { name: 'Admission information' })).toBeInTheDocument();
+    expect(container.querySelector('[name="Course"]')).toBeInTheDocument();
   });
 });

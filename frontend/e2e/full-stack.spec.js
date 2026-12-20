@@ -14,16 +14,19 @@ async function fillActiveStage(page) {
 }
 
 async function completeAndSubmit(page) {
-  for (let index = 0; index < 5; index += 1) {
-    if (await page.getByRole('button', { name: /submit for research prediction/i }).count()) break;
+  const fieldStageCount = (await page.locator('.step-button').count()) - 1;
+  for (let index = 0; index < fieldStageCount; index += 1) {
     await fillActiveStage(page);
-    const currentStage = await page.locator('.form-stage h2').textContent();
-    await page.getByRole('button', { name: /continue/i }).click();
-    await expect(page.locator('.form-stage h2')).not.toHaveText(currentStage);
+    await page.locator('.form-footer .button-primary').click();
+    if (index < fieldStageCount - 1) {
+      const nextSection = await page.locator('.step-button').nth(index + 1).innerText();
+      await expect(page.locator('.step-button.step-active')).toContainText(nextSection);
+    } else {
+      await expect(page.getByRole('heading', { name: 'Review your information' })).toBeVisible();
+    }
   }
-  await fillActiveStage(page);
-  await page.getByRole('button', { name: /submit for research prediction/i }).click();
-  await expect(page.getByText('Prediction returned')).toBeVisible({ timeout: 30_000 });
+  await page.getByRole('button', { name: /run research prediction/i }).click();
+  await expect(page.getByText('Assessment report')).toBeVisible({ timeout: 30_000 });
   await expect(page.getByText(/research output only/i)).toBeVisible();
   await expect(page.getByText('Uncalibrated', { exact: true })).toBeVisible();
   const scenario = page.url().includes('first-semester') ? 'first-semester' : 'admission';
@@ -39,11 +42,19 @@ test('dashboard to admission prediction uses the real 24-field saved pipeline', 
   });
   await page.goto('/');
   await expect(page.locator('.desktop-sidebar .connection-value')).toHaveText('Connected');
-  await page.getByRole('link', { name: /explore a prediction/i }).click();
-  await expect(page.getByRole('heading', { name: 'Admission prediction' })).toBeVisible();
+  await page.getByRole('link', { name: /start a student assessment/i }).click();
+  await expect(page.getByRole('heading', { name: 'Admission-stage assessment' })).toBeVisible();
   await completeAndSubmit(page);
   expect(submittedFeatureCount).toBe(24);
   await expect(page.getByText('Random Forest', { exact: true }).last()).toBeVisible();
+  await page.evaluate(() => { window.print = () => { window.__printInvoked = true; }; });
+  await page.getByRole('button', { name: 'Print or save as PDF' }).click();
+  expect(await page.evaluate(() => window.__printInvoked)).toBe(true);
+  await page.getByRole('button', { name: 'Return to dashboard' }).click();
+  await expect(page.getByRole('heading', { name: 'Recent assessment results' })).toBeVisible();
+  await page.getByRole('link', { name: 'Review result' }).click();
+  await expect(page.getByRole('heading', { name: 'Prediction summary' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Human review checklist' })).toBeVisible();
 });
 
 test('dashboard to first-semester prediction uses the real 30-field saved pipeline', async ({ page }) => {
@@ -56,7 +67,7 @@ test('dashboard to first-semester prediction uses the real 30-field saved pipeli
   await page.goto('/');
   await expect(page.locator('.desktop-sidebar .connection-value')).toHaveText('Connected');
   await page.locator('a.pathway-card').nth(1).click();
-  await expect(page.getByRole('heading', { name: 'First-semester prediction' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'First-semester review' })).toBeVisible();
   await completeAndSubmit(page);
   expect(submittedFeatureCount).toBe(30);
   await expect(page.getByText('Logistic Regression', { exact: true }).last()).toBeVisible();
@@ -65,11 +76,11 @@ test('dashboard to first-semester prediction uses the real 30-field saved pipeli
 test('incomplete and invalid values show errors, then corrected inputs can predict', async ({ page }) => {
   await page.goto('/predict/admission');
   await expect(page.locator('.desktop-sidebar .connection-value')).toHaveText('Connected');
-  await page.getByRole('button', { name: /continue/i }).click();
+  await page.getByRole('button', { name: /continue|review assessment/i }).click();
   await expect(page.getByText('This field is required.').first()).toBeVisible();
 
-  const ageInput = page.locator('[name="Age at enrollment"]');
-  await ageInput.fill('-1');
+  const gradeInput = page.locator('[name="Previous qualification (grade)"]');
+  await gradeInput.fill('-1');
   await page.getByLabel('Marital status').selectOption({ index: 1 });
   const stageFields = page.locator('.form-stage [name]');
   for (let index = 0; index < await stageFields.count(); index += 1) {
@@ -78,15 +89,16 @@ test('incomplete and invalid values show errors, then corrected inputs can predi
       if (!(await control.inputValue())) await control.selectOption({ index: 1 });
     } else if (!(await control.inputValue())) await control.fill('1');
   }
-  await page.getByRole('button', { name: /continue/i }).click();
+  await page.getByRole('button', { name: /continue|review assessment/i }).click();
   await expect(page.getByText('Enter a value of 0 or greater.')).toBeVisible();
-  await ageInput.fill('20');
-  await page.getByRole('button', { name: /continue/i }).click();
+  await gradeInput.fill('125');
+  await page.getByRole('button', { name: /continue|review assessment/i }).click();
   await fillActiveStage(page);
   await page.getByRole('button', { name: /continue/i }).click();
   await fillActiveStage(page);
-  await page.getByRole('button', { name: /submit for research prediction/i }).click();
-  await expect(page.getByText('Prediction returned')).toBeVisible({ timeout: 30_000 });
+  await page.getByRole('button', { name: /review assessment/i }).click();
+  await page.getByRole('button', { name: /run research prediction/i }).click();
+  await expect(page.getByText('Assessment report')).toBeVisible({ timeout: 30_000 });
 });
 
 test('API unavailable state can recover and retry against the real service', async ({ page }) => {
@@ -100,7 +112,7 @@ test('API unavailable state can recover and retry against the real service', asy
   await page.unroute('**/api/v1/models');
   await page.getByRole('button', { name: 'Retry API check' }).click();
   await expect(page.locator('.desktop-sidebar .connection-value')).toHaveText('Connected');
-  await expect(page.getByRole('heading', { name: 'Admission profile' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Admission information' })).toBeVisible();
 });
 
 test('invalid direct API request returns a validation response without server details', async ({ request }) => {
@@ -132,6 +144,6 @@ test('mobile navigation opens, navigates, and closes after selection', async ({ 
   const mobileNav = page.getByLabel('Mobile navigation');
   await expect(mobileNav.getByRole('link', { name: 'First-semester prediction' })).toBeVisible();
   await mobileNav.getByRole('link', { name: 'First-semester prediction' }).click();
-  await expect(page.getByRole('heading', { name: 'First-semester prediction' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'First-semester review' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Open navigation' })).toBeVisible();
 });

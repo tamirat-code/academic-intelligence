@@ -1,12 +1,12 @@
-import { useOutletContext } from 'react-router-dom';
+import { useNavigate, useOutletContext } from 'react-router-dom';
 import { ArrowLeft, CircleHelp, LoaderCircle, ShieldAlert } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { predict } from '../api/client';
 import PredictionForm from '../components/PredictionForm';
 import { FORM_CONFIG } from '../config/formFields';
 
 export default function PredictionPage({ scenario }) {
-  const { models, modelLoading, modelError, apiState, refreshModels } = useOutletContext();
+  const { models, modelLoading, modelError, apiState, refreshModels, runPrediction } = useOutletContext();
+  const navigate = useNavigate();
   const config = FORM_CONFIG[scenario];
   const metadata = models?.find((item) => item.scenario === scenario);
 
@@ -31,7 +31,8 @@ export default function PredictionPage({ scenario }) {
               config={config}
               metadata={metadata}
               apiReady={apiState === 'online'}
-              onPredict={(payload) => predict(scenario, payload)}
+              onPredict={(payload) => runPrediction(scenario, payload)}
+              onDashboard={() => navigate('/')}
             />
           )}
         </div>
