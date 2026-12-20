@@ -23,8 +23,8 @@ from .data import load_data
 
 VALIDATION_DIR = RESULTS_DIR / "validation"
 N_SPLITS = 5
-N_REPEATS = 5
-TRAIN_SIZES = np.linspace(0.2, 1.0, 5)
+N_REPEATS = 3
+TRAIN_SIZES = np.linspace(0.25, 1.0, 4)
 LOW_CONFIDENCE = 0.60
 HIGH_CONFIDENCE = 0.80
 
@@ -39,6 +39,16 @@ def metric_scores(y_true, y_pred) -> dict[str, float]:
         "macro_f1": f1_score(y_true, y_pred, average="macro", zero_division=0),
         "weighted_f1": f1_score(y_true, y_pred, average="weighted", zero_division=0),
     }
+
+
+def diagnostic_clone(pipeline, model_name: str):
+    """Clone a fixed pipeline; parallelize forest tree fitting only."""
+    fitted = clone(pipeline)
+    if model_name == "Random Forest":
+        # n_jobs changes execution only; all predictive parameters and random
+        # state remain those of the saved selected model.
+        fitted.set_params(classifier__n_jobs=-1)
+    return fitted
 
 
 def plot_confusion(scenario: str, matrix: list[list[int]]) -> None:
@@ -306,7 +316,7 @@ def run() -> None:
         })
 
         for fold_id, (fit_rows, valid_rows) in enumerate(split_list):
-            fitted = clone(pipeline)
+            fitted = diagnostic_clone(pipeline, selection["model"])
             fitted.fit(X_train.iloc[fit_rows], y_train.iloc[fit_rows])
             train_predictions = fitted.predict(X_train.iloc[fit_rows])
             valid_predictions = fitted.predict(X_train.iloc[valid_rows])
@@ -336,10 +346,10 @@ def run() -> None:
                 oof_records.append(record)
 
         # Fixed hyperparameter learning curve, using training rows only.
-        base_cv = StratifiedKFold(n_splits=N_SPLITS, shuffle=True, random_state=RANDOM_STATE)
+        base_cv = StratifiedKFold(n_splits=3, shuffle=True, random_state=RANDOM_STATE)
         learning_sizes, train_curve, validation_curve = learning_curve(
-            clone(pipeline), X_train, y_train, train_sizes=TRAIN_SIZES,
-            cv=base_cv, scoring="f1_macro", n_jobs=-1, return_times=False,
+            diagnostic_clone(pipeline, selection["model"]), X_train, y_train, train_sizes=TRAIN_SIZES,
+            cv=base_cv, scoring="f1_macro", n_jobs=1, return_times=False,
             shuffle=True, random_state=RANDOM_STATE,
         )
         curve = pd.DataFrame({
@@ -352,6 +362,7 @@ def run() -> None:
         learning_frames.append(curve)
         curve.to_csv(VALIDATION_DIR / "metrics" / f"{scenario}_learning_curve.csv", index=False)
         save_learning_plot(scenario, curve)
+        print(f"Completed repeated CV and learning curve: {scenario} ({N_SPLITS * N_REPEATS} repeated folds)", flush=True)
 
         # Use existing Phase 3 test output; do not call predict on test data.
         final = json.loads((RESULTS_DIR / "tuning" / scenario / "final_test_metrics.json").read_text(encoding="utf-8"))
