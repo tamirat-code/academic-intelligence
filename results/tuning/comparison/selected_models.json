@@ -1,0 +1,29 @@
+{
+  "admission": {
+    "model": "Random Forest",
+    "mean_test_macro_f1": 0.5837287254460859,
+    "std_test_macro_f1": 0.014518971536866281,
+    "mean_test_dropout_recall": 0.6173429167632738,
+    "mean_test_enrolled_recall": 0.4787401574803149,
+    "eligible_models": [
+      "Random Forest",
+      "Support Vector Machine"
+    ],
+    "selection_rule": "highest Dropout recall, then Enrolled recall, lower macro-F1 SD, lower train-validation gap, and higher mean macro F1 within one SE of top CV macro F1",
+    "model_path": "admission/models/selected_model.joblib"
+  },
+  "first_semester": {
+    "model": "Logistic Regression",
+    "mean_test_macro_f1": 0.6810163224294983,
+    "std_test_macro_f1": 0.019141347427748544,
+    "mean_test_dropout_recall": 0.7088298941185565,
+    "mean_test_enrolled_recall": 0.5606299212598425,
+    "eligible_models": [
+      "Logistic Regression",
+      "Random Forest",
+      "Support Vector Machine"
+    ],
+    "selection_rule": "highest Dropout recall, then Enrolled recall, lower macro-F1 SD, lower train-validation gap, and higher mean macro F1 within one SE of top CV macro F1",
+    "model_path": "first_semester/models/selected_model.joblib"
+  }
+}

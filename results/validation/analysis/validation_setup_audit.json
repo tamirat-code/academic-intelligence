@@ -1,0 +1,26 @@
+{
+  "dataset_rows": 4424,
+  "train_rows": 3539,
+  "test_rows": 885,
+  "train_test_disjoint": true,
+  "same_indices_in_both_scenarios": true,
+  "stratified": true,
+  "random_state": 42,
+  "feature_counts": {
+    "admission": 24,
+    "first_semester": 30
+  },
+  "second_semester_features": {
+    "admission": [],
+    "first_semester": []
+  },
+  "selected_models": {
+    "admission": "Random Forest",
+    "first_semester": "Logistic Regression"
+  },
+  "test_used_for_selection": false,
+  "preprocessing_pipeline_verified": {
+    "admission": true,
+    "first_semester": true
+  }
+}

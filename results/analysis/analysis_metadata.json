@@ -1,0 +1,24 @@
+{
+  "cv": {
+    "method": "RepeatedStratifiedKFold",
+    "n_splits": 5,
+    "n_repeats": 5,
+    "random_state": 42,
+    "same_folds_across_models_and_scenarios": true,
+    "data_scope": "baseline training indices only"
+  },
+  "permutation_importance": {
+    "scoring": "macro F1",
+    "n_repeats": 10,
+    "random_state": 42,
+    "data_scope": "baseline training indices only",
+    "raw_features": true
+  },
+  "baseline_split": {
+    "train_rows": 3539,
+    "test_rows": 885,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  }
+}

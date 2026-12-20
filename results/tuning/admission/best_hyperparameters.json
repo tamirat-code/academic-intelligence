@@ -1,0 +1,100 @@
+{
+  "Logistic Regression": {
+    "best_params": {
+      "classifier__alpha": 10.0,
+      "classifier__class_weight": "balanced",
+      "classifier__l1_ratio": 0.0,
+      "classifier__solver": "newton-cg"
+    },
+    "best_cv_macro_f1": 0.5734279967438701,
+    "cv_macro_f1_std": 0.023636385373874632,
+    "mean_cv_macro_precision": 0.5833719333613121,
+    "mean_cv_macro_recall": 0.5840426201994959,
+    "mean_cv_weighted_f1": 0.6210661771413765,
+    "mean_cv_dropout_recall": 0.5856634979519282,
+    "mean_cv_enrolled_recall": 0.5133858267716536,
+    "candidate_count": 12
+  },
+  "Decision Tree": {
+    "best_params": {
+      "classifier__class_weight": "balanced",
+      "classifier__max_depth": 10,
+      "classifier__min_samples_leaf": 1,
+      "classifier__min_samples_split": 2
+    },
+    "best_cv_macro_f1": 0.5154199201034055,
+    "cv_macro_f1_std": 0.02094788735191077,
+    "mean_cv_macro_precision": 0.5505240843771768,
+    "mean_cv_macro_recall": 0.5372656253999983,
+    "mean_cv_weighted_f1": 0.5567220584296548,
+    "mean_cv_dropout_recall": 0.4880284411469201,
+    "mean_cv_enrolled_recall": 0.5748031496062992,
+    "candidate_count": 24
+  },
+  "Random Forest": {
+    "best_params": {
+      "classifier__class_weight": "balanced",
+      "classifier__max_depth": null,
+      "classifier__min_samples_leaf": 3,
+      "classifier__min_samples_split": 2,
+      "classifier__n_estimators": 400
+    },
+    "best_cv_macro_f1": 0.5837287254460859,
+    "cv_macro_f1_std": 0.014518971536866281,
+    "mean_cv_macro_precision": 0.5853793600765743,
+    "mean_cv_macro_recall": 0.5913566607545423,
+    "mean_cv_weighted_f1": 0.6317049338413996,
+    "mean_cv_dropout_recall": 0.6173429167632738,
+    "mean_cv_enrolled_recall": 0.4787401574803149,
+    "candidate_count": 16
+  },
+  "Support Vector Machine": {
+    "best_params": {
+      "classifier__C": 2.0,
+      "classifier__class_weight": "balanced",
+      "classifier__gamma": "scale",
+      "classifier__kernel": "rbf"
+    },
+    "best_cv_macro_f1": 0.5839132240965408,
+    "cv_macro_f1_std": 0.012083339929236015,
+    "mean_cv_macro_precision": 0.5905751728525827,
+    "mean_cv_macro_recall": 0.5923149206895053,
+    "mean_cv_weighted_f1": 0.6315545212072844,
+    "mean_cv_dropout_recall": 0.5821354045907721,
+    "mean_cv_enrolled_recall": 0.5055118110236221,
+    "candidate_count": 18
+  },
+  "K-Nearest Neighbors": {
+    "best_params": {
+      "classifier__metric": "minkowski",
+      "classifier__n_neighbors": 5,
+      "classifier__p": 1,
+      "classifier__weights": "uniform"
+    },
+    "best_cv_macro_f1": 0.5072716693067499,
+    "cv_macro_f1_std": 0.017912578807683863,
+    "mean_cv_macro_precision": 0.518919386747081,
+    "mean_cv_macro_recall": 0.5054826677995015,
+    "mean_cv_weighted_f1": 0.5730825473350396,
+    "mean_cv_dropout_recall": 0.552295386042198,
+    "mean_cv_enrolled_recall": 0.22677165354330708,
+    "candidate_count": 12
+  },
+  "Gradient Boosting": {
+    "best_params": {
+      "classifier__learning_rate": 0.1,
+      "classifier__max_depth": 3,
+      "classifier__min_samples_leaf": 5,
+      "classifier__n_estimators": 200,
+      "classifier__subsample": 0.8
+    },
+    "best_cv_macro_f1": 0.5713100317263724,
+    "cv_macro_f1_std": 0.011433129625737733,
+    "mean_cv_macro_precision": 0.6133979023760582,
+    "mean_cv_macro_recall": 0.5667832330594345,
+    "mean_cv_weighted_f1": 0.6430415895152326,
+    "mean_cv_dropout_recall": 0.6217366102480872,
+    "mean_cv_enrolled_recall": 0.2251968503937008,
+    "candidate_count": 32
+  }
+}

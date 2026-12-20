@@ -1,0 +1,76 @@
+{
+  "model": "Logistic Regression",
+  "metrics": {
+    "accuracy": 0.6994350282485876,
+    "macro_precision": 0.6650154896525132,
+    "macro_recall": 0.6672564437919052,
+    "macro_f1": 0.6589948692190981,
+    "weighted_f1": 0.7120208434010477,
+    "dropout_precision": 0.7813765182186235,
+    "dropout_recall": 0.6795774647887324,
+    "dropout_f1": 0.7269303201506592,
+    "enrolled_precision": 0.38362068965517243,
+    "enrolled_recall": 0.559748427672956,
+    "enrolled_f1": 0.45524296675191817,
+    "graduate_precision": 0.8300492610837439,
+    "graduate_recall": 0.7624434389140271,
+    "graduate_f1": 0.7948113207547169
+  },
+  "classification_report": {
+    "Dropout": {
+      "precision": 0.7813765182186235,
+      "recall": 0.6795774647887324,
+      "f1-score": 0.7269303201506592,
+      "support": 284.0
+    },
+    "Enrolled": {
+      "precision": 0.38362068965517243,
+      "recall": 0.559748427672956,
+      "f1-score": 0.45524296675191817,
+      "support": 159.0
+    },
+    "Graduate": {
+      "precision": 0.8300492610837439,
+      "recall": 0.7624434389140271,
+      "f1-score": 0.7948113207547169,
+      "support": 442.0
+    },
+    "accuracy": 0.6994350282485876,
+    "macro avg": {
+      "precision": 0.6650154896525132,
+      "recall": 0.6672564437919052,
+      "f1-score": 0.6589948692190981,
+      "support": 885.0
+    },
+    "weighted avg": {
+      "precision": 0.7342241742692387,
+      "recall": 0.6994350282485876,
+      "f1-score": 0.7120208434010477,
+      "support": 885.0
+    }
+  },
+  "confusion_matrix": {
+    "class_order": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "matrix": [
+      [
+        193,
+        64,
+        27
+      ],
+      [
+        28,
+        89,
+        42
+      ],
+      [
+        26,
+        79,
+        337
+      ]
+    ]
+  }
+}

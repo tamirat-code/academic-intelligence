@@ -1,0 +1,3 @@
+scenario,phase2_baseline_model,phase2_baseline_cv_train_macro_f1,phase2_baseline_cv_validation_macro_f1,phase2_baseline_cv_gap,tuned_selected_model,tuned_train_cv_macro_f1,tuned_validation_macro_f1,tuned_cv_gap
+admission,Logistic Regression,0.6133263708744026,0.5529561190173422,0.060370251857060374,Random Forest,0.8304748671088367,0.5837287254460859,0.24674614166275077
+first_semester,Gradient Boosting,0.7610136348773462,0.6586583184730646,0.10235531640428153,Logistic Regression,0.7325561669759163,0.6810163224294983,0.05153984454641802
