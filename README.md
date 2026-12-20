@@ -23,6 +23,236 @@ The holdout results are existing, one-time results, not fresh evaluations or sel
 The tree includes project source, notebooks, docs, data, and saved results. It omits the Git internals, local virtual environment, Python bytecode caches, and generated notebook checkpoint copies.
 
 ```text
+student-academic-intelligence/
+├── .agents/
+├── .aws/
+├── .codex/
+├── .pytest_cache/
+│   ├── v/
+│   │   └── cache/
+│   │       ├── lastfailed
+│   │       └── nodeids
+│   ├── .gitignore
+│   ├── CACHEDIR.TAG
+│   └── README.md
+├── app/
+│   ├── api/
+│   │   ├── __init__.py
+│   │   └── routes.py
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── config.py
+│   │   └── model_registry.py
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── requests.py
+│   │   └── responses.py
+│   ├── services/
+│   │   ├── __init__.py
+│   │   └── prediction.py
+│   ├── __init__.py
+│   └── main.py
+├── data/
+│   └── data.csv
+├── docs/
+│   ├── api_backend.md
+│   ├── dataset_and_eda.md
+│   ├── experiments_and_results.md
+│   ├── limitations_and_future_work.md
+│   ├── methodology.md
+│   ├── model_explainability.md
+│   ├── model_validation.md
+│   └── project_overview.md
+├── notebooks/
+│   ├── 01_exploratory_data_analysis.ipynb
+│   └── 02_data_preprocessing.ipynb
+├── results/
+│   ├── analysis/
+│   │   ├── admission_confusion_matrix.png
+│   │   ├── admission_cv_model_comparison.png
+│   │   ├── admission_cv_other_metrics.png
+│   │   ├── admission_cv_score_distributions.png
+│   │   ├── admission_feature_importance.csv
+│   │   ├── admission_feature_importance.png
+│   │   ├── admission_paired_fold_macro_f1.csv
+│   │   ├── analysis_metadata.json
+│   │   ├── confusion_matrices.json
+│   │   ├── experimental_analysis.md
+│   │   ├── feature_importance_comparison.csv
+│   │   ├── first_semester_confusion_matrix.png
+│   │   ├── first_semester_cv_model_comparison.png
+│   │   ├── first_semester_cv_other_metrics.png
+│   │   ├── first_semester_cv_score_distributions.png
+│   │   ├── first_semester_feature_importance.csv
+│   │   ├── first_semester_feature_importance.png
+│   │   ├── first_semester_paired_fold_macro_f1.csv
+│   │   ├── generalization_comparison.png
+│   │   ├── generalization_metrics.csv
+│   │   ├── paired_model_differences.csv
+│   │   ├── per_class_performance.png
+│   │   ├── repeated_cv_fold_scores.csv
+│   │   ├── repeated_cv_summary.csv
+│   │   └── test_per_class_metrics.csv
+│   ├── explainability/
+│   │   ├── admission/
+│   │   │   ├── class_feature_importance.csv
+│   │   │   ├── explained_training_samples.csv
+│   │   │   ├── global_feature_importance.csv
+│   │   │   ├── grouped_shap_values.csv
+│   │   │   ├── individual_explanations.csv
+│   │   │   └── transformed_onehot_importance.csv
+│   │   ├── analysis/
+│   │   │   └── cross_scenario_rank_comparison.csv
+│   │   ├── first_semester/
+│   │   │   ├── class_feature_importance.csv
+│   │   │   ├── explained_training_samples.csv
+│   │   │   ├── global_feature_importance.csv
+│   │   │   ├── grouped_shap_values.csv
+│   │   │   ├── individual_explanations.csv
+│   │   │   └── transformed_onehot_importance.csv
+│   │   ├── plots/
+│   │   │   ├── admission_dropout_shap.png
+│   │   │   ├── admission_enrolled_shap.png
+│   │   │   ├── admission_global_shap.png
+│   │   │   ├── admission_graduate_shap.png
+│   │   │   ├── admission_individual_dropout_81.png
+│   │   │   ├── admission_individual_enrolled_257.png
+│   │   │   ├── admission_individual_graduate_42.png
+│   │   │   ├── first_semester_dropout_shap.png
+│   │   │   ├── first_semester_enrolled_shap.png
+│   │   │   ├── first_semester_global_shap.png
+│   │   │   ├── first_semester_graduate_shap.png
+│   │   │   ├── first_semester_individual_dropout_81.png
+│   │   │   ├── first_semester_individual_enrolled_324.png
+│   │   │   └── first_semester_individual_graduate_58.png
+│   │   ├── explainability_report.md
+│   │   └── reproducibility_metadata.json
+│   ├── final_comparison/
+│   │   ├── audit_metadata.json
+│   │   ├── class_recall_comparison.png
+│   │   ├── consolidated_comparison.csv
+│   │   ├── final_model_comparison_report.md
+│   │   ├── generalization_gap_comparison.png
+│   │   ├── model_selection_summary.json
+│   │   └── performance_comparison.png
+│   ├── metrics/
+│   │   ├── admission_cv_results.csv
+│   │   ├── experiment_results.json
+│   │   ├── first_semester_cv_results.csv
+│   │   └── test_metrics.csv
+│   ├── models/
+│   │   ├── admission_best_model.joblib
+│   │   └── first_semester_best_model.joblib
+│   ├── plots/
+│   │   ├── admission_confusion_matrix.png
+│   │   ├── admission_cv_macro_f1.png
+│   │   ├── first_semester_confusion_matrix.png
+│   │   └── first_semester_cv_macro_f1.png
+│   ├── tuning/
+│   │   ├── admission/
+│   │   │   ├── grid_search/
+│   │   │   │   ├── decision_tree_cv_results.csv
+│   │   │   │   ├── gradient_boosting_cv_results.csv
+│   │   │   │   ├── k_nearest_neighbors_cv_results.csv
+│   │   │   │   ├── logistic_regression_cv_results.csv
+│   │   │   │   ├── random_forest_cv_results.csv
+│   │   │   │   └── support_vector_machine_cv_results.csv
+│   │   │   ├── models/
+│   │   │   │   ├── best_decision_tree.joblib
+│   │   │   │   ├── best_gradient_boosting.joblib
+│   │   │   │   ├── best_k_nearest_neighbors.joblib
+│   │   │   │   ├── best_logistic_regression.joblib
+│   │   │   │   ├── best_random_forest.joblib
+│   │   │   │   ├── best_support_vector_machine.joblib
+│   │   │   │   └── selected_model.joblib
+│   │   │   ├── best_hyperparameters.json
+│   │   │   ├── confusion_matrix.csv
+│   │   │   ├── confusion_matrix.png
+│   │   │   ├── final_test_metrics.json
+│   │   │   ├── optimization_results.csv
+│   │   │   ├── search_spaces.json
+│   │   │   └── selection.json
+│   │   ├── comparison/
+│   │   │   ├── admission_cv_comparison.png
+│   │   │   ├── all_optimized_models.csv
+│   │   │   ├── first_semester_cv_comparison.png
+│   │   │   ├── generalization_comparison.csv
+│   │   │   ├── parameter_effects.csv
+│   │   │   ├── phase_comparison.csv
+│   │   │   ├── selected_models.json
+│   │   │   └── selected_test_metrics.csv
+│   │   ├── first_semester/
+│   │   │   ├── grid_search/
+│   │   │   │   ├── decision_tree_cv_results.csv
+│   │   │   │   ├── gradient_boosting_cv_results.csv
+│   │   │   │   ├── k_nearest_neighbors_cv_results.csv
+│   │   │   │   ├── logistic_regression_cv_results.csv
+│   │   │   │   ├── random_forest_cv_results.csv
+│   │   │   │   └── support_vector_machine_cv_results.csv
+│   │   │   ├── models/
+│   │   │   │   ├── best_decision_tree.joblib
+│   │   │   │   ├── best_gradient_boosting.joblib
+│   │   │   │   ├── best_k_nearest_neighbors.joblib
+│   │   │   │   ├── best_logistic_regression.joblib
+│   │   │   │   ├── best_random_forest.joblib
+│   │   │   │   ├── best_support_vector_machine.joblib
+│   │   │   │   └── selected_model.joblib
+│   │   │   ├── best_hyperparameters.json
+│   │   │   ├── confusion_matrix.csv
+│   │   │   ├── confusion_matrix.png
+│   │   │   ├── final_test_metrics.json
+│   │   │   ├── optimization_results.csv
+│   │   │   ├── search_spaces.json
+│   │   │   └── selection.json
+│   │   └── hyperparameter_optimization_report.md
+│   └── validation/
+│       ├── analysis/
+│       │   └── validation_setup_audit.json
+│       ├── metrics/
+│       │   ├── admission_learning_curve.csv
+│       │   ├── confidence_reliability_bins.csv
+│       │   ├── confidence_summary.csv
+│       │   ├── existing_test_confusion_matrices.json
+│       │   ├── first_semester_learning_curve.csv
+│       │   ├── learning_curve_summary.csv
+│       │   ├── phase3_selected_fold_scores.csv
+│       │   ├── repeated_cv_fold_scores.csv
+│       │   ├── repeated_cv_oof_predictions.csv
+│       │   ├── repeated_cv_summary.csv
+│       │   └── test_per_class_metrics.csv
+│       ├── plots/
+│       │   ├── admission_confidence_distribution.png
+│       │   ├── admission_confidence_reliability.png
+│       │   ├── admission_confusion_matrix.png
+│       │   ├── admission_learning_curve.png
+│       │   ├── first_semester_confidence_distribution.png
+│       │   ├── first_semester_confidence_reliability.png
+│       │   ├── first_semester_confusion_matrix.png
+│       │   ├── first_semester_learning_curve.png
+│       │   ├── per_class_performance.png
+│       │   ├── repeated_cv_score_distributions.png
+│       │   └── training_vs_cv_performance.png
+│       └── model_validation_report.md
+├── src/
+│   └── student_performance/
+│       ├── __init__.py
+│       ├── config.py
+│       ├── data.py
+│       ├── diagnostics.py
+│       ├── evaluation.py
+│       ├── explainability.py
+│       ├── models.py
+│       ├── preprocessing.py
+│       ├── train.py
+│       ├── tuning.py
+│       ├── validation.py
+│       └── visualization.py
+├── tests/
+│   ├── __init__.py
+│   └── test_api.py
+├── README.md
+├── requirements-project.txt
+└── requirements.txt
 ```text
 student-academic-intelligence/
 ├── .agents/
@@ -266,4 +496,5 @@ PYTHONPATH=src python -m student_performance.train
 - [Model validation](docs/model_validation.md)
 - [Model explainability](docs/model_explainability.md)
 - [Limitations and future work](docs/limitations_and_future_work.md)
+- [FastAPI backend and endpoints](docs/api_backend.md)
 
