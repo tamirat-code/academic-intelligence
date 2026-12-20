@@ -23,10 +23,10 @@ PYTHONPATH=src .venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 
 FastAPI's OpenAPI schema and interactive docs are available at `/openapi.json` and `/docs`. Set CORS origins as a comma-separated environment variable before startup:
 
 ```bash
-export CORS_ALLOWED_ORIGINS="http://localhost:3000,http://127.0.0.1:3000"
+export CORS_ALLOWED_ORIGINS="http://localhost:5173,http://127.0.0.1:5173"
 ```
 
-The default permits those two local development origins. CORS credentials are disabled. The project includes no database or persistence layer.
+The default permits the two Vite development origins (`http://localhost:5173` and `http://127.0.0.1:5173`). CORS credentials are disabled. The frontend uses `VITE_API_BASE_URL` to select its API host; this value is public and must not contain credentials. Start the backend before the frontend so the UI can load model metadata at startup. The project includes no database or persistence layer.
 
 ## Model loading
 

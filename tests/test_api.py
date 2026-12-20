@@ -148,6 +148,19 @@ def test_models_endpoint_reports_paths_as_hash_identifiers_and_feature_names(cli
     assert models["first_semester"]["probabilities_calibrated"] is False
 
 
+def test_cors_preflight_allows_configured_vite_development_origin(client):
+    response = client._request(
+        "OPTIONS",
+        "/api/v1/models",
+        headers={
+            "Origin": "http://127.0.0.1:5173",
+            "Access-Control-Request-Method": "GET",
+        },
+    )
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == "http://127.0.0.1:5173"
+
+
 @pytest.mark.parametrize(
     ("path", "payload", "scenario", "model"),
     [
