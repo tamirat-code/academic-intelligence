@@ -1,0 +1,43 @@
+{
+  "phase": "6 final comparison",
+  "created_utc": "2026-12-20T08:42:45.818074+00:00",
+  "model_retraining_or_retuning": false,
+  "new_test_predictions_generated": false,
+  "test_used_for_new_model_selection": false,
+  "source_artifacts": {
+    "results/metrics/test_metrics.csv": "a4cc2253749b0d7311ed970634493d7e20120ef8b9f629bba7678bf76d1a1de2",
+    "results/metrics/admission_cv_results.csv": "6fc0d67c51bca8e65de599ac1c85d575544746841c21489a6d5bc105f5aa9d70",
+    "results/metrics/first_semester_cv_results.csv": "21e9480d41fc83b6011452a07b648e173dcc00a1427eee7e14049c5174d80102",
+    "results/analysis/experimental_analysis.md": "61e4f648ac8a6b8eb1746f08366dd7ef2e9d453260799d047a8f9c66c4deec9c",
+    "results/analysis/test_per_class_metrics.csv": "0107a1962a8c17442b7950ab7c11725609f4664f3b77bf541698d8b9378f1f8a",
+    "results/analysis/generalization_metrics.csv": "0e2cc63091cd2f4b886f3a629d0d6bd56e787777021ac21a700be34597d97492",
+    "results/tuning/comparison/phase_comparison.csv": "0f7eaf4e97bb60c7e977894a34e7c13696055bbd64759c5e31dfb1cc17651a3f",
+    "results/tuning/comparison/selected_test_metrics.csv": "9b38baec26e8df34a14cd20c8d5a38ef476b02d89db89fb32b87e11b1311e7a9",
+    "results/tuning/comparison/generalization_comparison.csv": "6a9dc5cf7eb3ca9ae36b9e4c66a5194f96e4227dd21fad0d23194d6b6799d013",
+    "results/tuning/admission/selection.json": "058d2118bba0f38a49959ff21a271a6fdaa0c801123a46ef55a9822137db37a8",
+    "results/tuning/first_semester/selection.json": "ae8865e385580b8718604f9f9330ea690915e6971e8748cab482981980ab2b11",
+    "results/tuning/admission/models/selected_model.joblib": "3d493ee197552fd848d589676b2d955ff64c206510e9a5ff6cc2c653d06b78d6",
+    "results/tuning/first_semester/models/selected_model.joblib": "628e17bce25945fea80c4edaadc2adea3d8bd9d7ad178ca54aa3742580b44a6e",
+    "results/validation/model_validation_report.md": "c0c041e9843a1daca94a3fb092505e31c7ff66b461f7f9f31957848be3850dd4",
+    "results/validation/metrics/repeated_cv_summary.csv": "321a0df7e66db3e21ea90585a6a54e74e7f023237573315e5aee118fd2f5337d",
+    "results/validation/metrics/phase3_selected_fold_scores.csv": "87e83f4fca145c4631ed6621136b990511100b15058a01570e72bafc7f16c12f",
+    "results/validation/metrics/learning_curve_summary.csv": "0ee67dd151b1e18243ecd1fa111ab6d20d1871c7e5ddc2ffbf4b8d74bd4ce835",
+    "results/validation/metrics/test_per_class_metrics.csv": "f6367dbb1ab0dedd4f2635a2976dd729781e9dbf1a6c40eac0a39941e11da982",
+    "results/validation/metrics/confidence_summary.csv": "4828dfaf658d274187384889dd2cd5bea7ab633dd49833c5b2036c7b232b3e08",
+    "results/validation/analysis/validation_setup_audit.json": "52726cf2875697c2c26407e348f74ffded5c17d7f708a20747f8a81a7b152709",
+    "results/explainability/explainability_report.md": "5b347c72aaa90cf5dc6079f7a7376c857af393c8ca3ae9c0d641b74bf947d34e",
+    "results/explainability/reproducibility_metadata.json": "3145f2cfc0e59ad55de04945d691bdb4689f444b5f7952c344c9831b38ae8d89",
+    "results/explainability/admission/global_feature_importance.csv": "5bd1b5891764e7aff9c9e8d825389474d931a885c0cc05626f2af664b02b9942",
+    "results/explainability/first_semester/global_feature_importance.csv": "f6a6197208cfed7e131ac8ad7e467e2e96e73ab9c241b78fcd6104e27a18f8a9"
+  },
+  "baseline_test_metrics_source": "results/metrics/test_metrics.csv (existing Phase 1 saved metrics)",
+  "tuned_test_metrics_source": "results/tuning/comparison/selected_test_metrics.csv (existing Phase 3 saved metrics)",
+  "selection_rule_source": "results/tuning/{admission,first_semester}/selection.json; Phase 3 selection retained",
+  "known_validation_caveat": "Phase 4 repeated CV and learning curves keep selected hyperparameters fixed but are not nested CV; training folds overlap and selection optimism remains. Test values are descriptive only.",
+  "preexisting_results_artifact_verification": {
+    "snapshot_file_count": 137,
+    "changed_count": 0,
+    "missing_count": 0,
+    "verification": "sha256 comparison against hashes captured before Phase 6 output generation"
+  }
+}

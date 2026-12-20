@@ -1,0 +1,27 @@
+{
+  "phase3_selections_preserved": true,
+  "test_metrics_used_for_new_selection": false,
+  "scenarios": {
+    "admission": {
+      "baseline_model": "Logistic Regression",
+      "tuned_model": "Random Forest",
+      "final_recommendation": "Retain tuned Random Forest as the admission research candidate, with a controlled pilot only after external validation and risk/fairness/operational safeguards. Its large train-validation gap is a substantial caution.",
+      "status": {
+        "research_candidate": true,
+        "controlled_pilot": false,
+        "production_ready": false
+      }
+    },
+    "first_semester": {
+      "baseline_model": "Gradient Boosting",
+      "tuned_model": "Logistic Regression",
+      "final_recommendation": "Retain tuned Logistic Regression as the first-semester research candidate. Its CV stability and smaller gap are comparatively encouraging, but Dropout recall declined from baseline and Enrolled remains weak; controlled pilot only after independent validation and safeguards.",
+      "status": {
+        "research_candidate": true,
+        "controlled_pilot": false,
+        "production_ready": false
+      }
+    }
+  },
+  "selection_basis": "Existing Phase 3 training-only CV/model-selection records and Phase 4 robustness diagnostics. Existing test results are included only as descriptive post-selection evidence and did not drive a new selection."
+}
