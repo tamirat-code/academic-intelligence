@@ -1,0 +1,31 @@
+scenario,feature,mean_abs_shap,mean_signed_shap_across_classes,rank
+first_semester,Curricular units 1st sem (approved),1.1469997837863668,3.284409781182755e-16,1
+first_semester,Course,0.5528881801528122,1.850371707708594e-17,2
+first_semester,Father's qualification,0.43183848809152914,1.942890293094024e-16,3
+first_semester,Curricular units 1st sem (enrolled),0.3978212775947099,1.734723475976807e-17,4
+first_semester,Father's occupation,0.374283547751144,-9.512067059939493e-17,5
+first_semester,Mother's qualification,0.3738233895661061,5.898059818321144e-17,6
+first_semester,Mother's occupation,0.28211954912486253,-1.3415194880887307e-16,7
+first_semester,Curricular units 1st sem (grade),0.269008128901385,8.928043489693967e-16,8
+first_semester,Application mode,0.24831281280116604,1.5439038936193583e-16,9
+first_semester,Tuition fees up to date,0.24194378853909249,-9.71445146547012e-17,10
+first_semester,Curricular units 1st sem (evaluations),0.1973953945457048,-1.0625181290357943e-17,11
+first_semester,Unemployment rate,0.17020842679072526,-1.273576151946306e-16,12
+first_semester,Application order,0.16025606907969514,-1.734723475976807e-17,13
+first_semester,Curricular units 1st sem (credited),0.13898015308244588,1.5699247457590104e-16,14
+first_semester,Scholarship holder,0.125664252450494,6.013708050052931e-17,15
+first_semester,Gender,0.10270845975379489,3.411622836087721e-17,16
+first_semester,Debtor,0.10257106739706563,8.326672684688674e-17,17
+first_semester,Previous qualification,0.09573050820485735,2.2551405187698492e-17,18
+first_semester,Displaced,0.08098212147397002,1.4456028966473393e-18,19
+first_semester,Age at enrollment,0.0652217133708813,4.521845860712877e-16,20
+first_semester,Curricular units 1st sem (without evaluations),0.05254518414855952,6.314393452555578e-16,21
+first_semester,Admission grade,0.0335220615613483,-3.1456319031046104e-16,22
+first_semester,Marital status,0.03340512028778344,5.204170427930421e-18,23
+first_semester,GDP,0.030882349855756646,7.895883021487767e-16,24
+first_semester,Nacionality,0.02550018559784552,5.406554833461049e-17,25
+first_semester,Previous qualification (grade),0.019451308867007435,2.5343225781848666e-16,26
+first_semester,Daytime/evening attendance,0.015517169354086572,1.0986582014519778e-17,27
+first_semester,International,0.009048522830628965,5.608939238991677e-17,28
+first_semester,Inflation rate,0.008840188506614041,-2.0166160408230382e-17,29
+first_semester,Educational special needs,0.0027053125318917052,8.832633698515242e-17,30

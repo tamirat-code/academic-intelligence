@@ -1,0 +1,91 @@
+scenario,class_name,feature,mean_abs_shap,mean_signed_shap,output_space,rank
+first_semester,Dropout,Marital status,0.043702973515062075,0.0007868155065937012,multiclass decision score (logit/margin),23
+first_semester,Dropout,Application mode,0.2891663453198073,0.02766889267879292,multiclass decision score (logit/margin),9
+first_semester,Dropout,Application order,0.1447440142990225,0.017614118282606495,multiclass decision score (logit/margin),14
+first_semester,Dropout,Course,0.5191227553398008,0.024557320001495894,multiclass decision score (logit/margin),3
+first_semester,Dropout,Daytime/evening attendance,0.020610792881066233,-0.004771016870617179,multiclass decision score (logit/margin),26
+first_semester,Dropout,Previous qualification,0.07321049576138529,0.03923150116973092,multiclass decision score (logit/margin),20
+first_semester,Dropout,Previous qualification (grade),0.024692211112494894,-0.0019804553045217996,multiclass decision score (logit/margin),25
+first_semester,Dropout,Nacionality,0.030574760560695094,-0.015422023763104637,multiclass decision score (logit/margin),24
+first_semester,Dropout,Mother's qualification,0.3130630934369473,0.06580596017868623,multiclass decision score (logit/margin),8
+first_semester,Dropout,Father's qualification,0.5825437606714795,0.016519430883340458,multiclass decision score (logit/margin),2
+first_semester,Dropout,Mother's occupation,0.3520673806490164,-0.010802487465479078,multiclass decision score (logit/margin),7
+first_semester,Dropout,Father's occupation,0.4906681620467942,0.015320726223313574,multiclass decision score (logit/margin),4
+first_semester,Dropout,Admission grade,0.019233014759842935,-0.006338264182216348,multiclass decision score (logit/margin),27
+first_semester,Dropout,Displaced,0.12147318221095471,-0.0013856256525964486,multiclass decision score (logit/margin),15
+first_semester,Dropout,Educational special needs,0.003054392716041414,0.0009907911228664713,multiclass decision score (logit/margin),30
+first_semester,Dropout,Debtor,0.09437932136278647,0.010604418130650183,multiclass decision score (logit/margin),17
+first_semester,Dropout,Tuition fees up to date,0.36291568280864034,-0.031285834724882854,multiclass decision score (logit/margin),6
+first_semester,Dropout,Gender,0.15406268963069047,-0.0038839333520342043,multiclass decision score (logit/margin),13
+first_semester,Dropout,Scholarship holder,0.08797796087963317,-0.015899631484271055,multiclass decision score (logit/margin),18
+first_semester,Dropout,Age at enrollment,0.09783257005632513,0.02088456191904472,multiclass decision score (logit/margin),16
+first_semester,Dropout,International,0.0132786593745739,-0.0132786593745739,multiclass decision score (logit/margin),28
+first_semester,Dropout,Unemployment rate,0.25531264018609295,-0.009710951825627673,multiclass decision score (logit/margin),10
+first_semester,Dropout,Inflation rate,0.013260282759921579,-0.0007632439034272863,multiclass decision score (logit/margin),29
+first_semester,Dropout,GDP,0.046323524783631165,-0.014419296345313122,multiclass decision score (logit/margin),22
+first_semester,Dropout,Curricular units 1st sem (credited),0.20847022962366593,-0.017596791974192262,multiclass decision score (logit/margin),12
+first_semester,Dropout,Curricular units 1st sem (enrolled),0.47925908804687567,-0.00760728711185516,multiclass decision score (logit/margin),5
+first_semester,Dropout,Curricular units 1st sem (evaluations),0.06751403023816693,-0.00023912879659327462,multiclass decision score (logit/margin),21
+first_semester,Dropout,Curricular units 1st sem (approved),1.4472815641923773,0.07205837600837127,multiclass decision score (logit/margin),1
+first_semester,Dropout,Curricular units 1st sem (grade),0.24654495885278785,0.048078533145347206,multiclass decision score (logit/margin),11
+first_semester,Dropout,Curricular units 1st sem (without evaluations),0.07881777622283816,-0.0662265547100611,multiclass decision score (logit/margin),19
+first_semester,Enrolled,Marital status,0.01752120485689809,-0.008512510840650384,multiclass decision score (logit/margin),25
+first_semester,Enrolled,Application mode,0.20636864115696035,-0.030993057251738964,multiclass decision score (logit/margin),8
+first_semester,Enrolled,Application order,0.19486241899146914,0.007151280697870985,multiclass decision score (logit/margin),9
+first_semester,Enrolled,Course,0.4292225851936658,0.05992410084551329,multiclass decision score (logit/margin),3
+first_semester,Enrolled,Daytime/evening attendance,0.0039050054262919076,-0.00032984186894332776,multiclass decision score (logit/margin),29
+first_semester,Enrolled,Previous qualification,0.12588703302851031,-0.04347514626055707,multiclass decision score (logit/margin),13
+first_semester,Enrolled,Previous qualification (grade),0.02917696330051589,0.002340157852817991,multiclass decision score (logit/margin),22
+first_semester,Enrolled,Nacionality,0.018092870666075383,0.00861934701185879,multiclass decision score (logit/margin),24
+first_semester,Enrolled,Mother's qualification,0.5181281049732521,-0.04384756969436528,multiclass decision score (logit/margin),1
+first_semester,Enrolled,Father's qualification,0.512384116178413,0.021308582595299743,multiclass decision score (logit/margin),2
+first_semester,Enrolled,Mother's occupation,0.2672444609089078,-0.05507862977485709,multiclass decision score (logit/margin),7
+first_semester,Enrolled,Father's occupation,0.33460274842226173,-0.02302430558615622,multiclass decision score (logit/margin),4
+first_semester,Enrolled,Admission grade,0.031050077582180955,-0.010232592084579854,multiclass decision score (logit/margin),21
+first_semester,Enrolled,Displaced,0.03743344401334451,0.0004269974602282641,multiclass decision score (logit/margin),20
+first_semester,Enrolled,Educational special needs,0.0020353768783837474,0.0020353768783837474,multiclass decision score (logit/margin),30
+first_semester,Enrolled,Debtor,0.05947727973281304,0.00668284041941719,multiclass decision score (logit/margin),16
+first_semester,Enrolled,Tuition fees up to date,0.04883808210375224,0.004210179491702779,multiclass decision score (logit/margin),17
+first_semester,Enrolled,Gender,0.0388695533790768,0.0009799047070355477,multiclass decision score (logit/margin),19
+first_semester,Enrolled,Scholarship holder,0.10051841779610733,-0.018165979119778443,multiclass decision score (logit/margin),15
+first_semester,Enrolled,Age at enrollment,0.020916911249090477,-0.004465185038942461,multiclass decision score (logit/margin),23
+first_semester,Enrolled,International,0.010584127473119407,0.010584127473119407,multiclass decision score (logit/margin),26
+first_semester,Enrolled,Unemployment rate,0.17950676355333903,0.006827635059393212,multiclass decision score (logit/margin),10
+first_semester,Enrolled,Inflation rate,0.007364301854937457,0.0004238792336139071,multiclass decision score (logit/margin),27
+first_semester,Enrolled,GDP,0.044955334690045305,0.01399341471155827,multiclass decision score (logit/margin),18
+first_semester,Enrolled,Curricular units 1st sem (credited),0.12968325398930985,0.01094645142908772,multiclass decision score (logit/margin),12
+first_semester,Enrolled,Curricular units 1st sem (enrolled),0.11747282834518828,-0.0018646480689712413,multiclass decision score (logit/margin),14
+first_semester,Enrolled,Curricular units 1st sem (evaluations),0.2960930918185506,0.0010487358624033886,multiclass decision score (logit/margin),5
+first_semester,Enrolled,Curricular units 1st sem (approved),0.2732181114871822,0.013603195049904978,multiclass decision score (logit/margin),6
+first_semester,Enrolled,Curricular units 1st sem (grade),0.1569672344992965,0.03061005352420971,multiclass decision score (logit/margin),11
+first_semester,Enrolled,Curricular units 1st sem (without evaluations),0.0048372355439737415,0.004064482147944741,multiclass decision score (logit/margin),28
+first_semester,Graduate,Marital status,0.03899118249139014,0.007725695334056698,multiclass decision score (logit/margin),23
+first_semester,Graduate,Application mode,0.24940345192673052,0.0033241645729465055,multiclass decision score (logit/margin),8
+first_semester,Graduate,Application order,0.14116177394859378,-0.024765398980477533,multiclass decision score (logit/margin),14
+first_semester,Graduate,Course,0.71031919992497,-0.08448142084700913,multiclass decision score (logit/margin),2
+first_semester,Graduate,Daytime/evening attendance,0.022035709754901576,0.00510085873956054,multiclass decision score (logit/margin),25
+first_semester,Graduate,Previous qualification,0.08809399582467646,0.004243645090826217,multiclass decision score (logit/margin),16
+first_semester,Graduate,Previous qualification (grade),0.004484752188011524,-0.0003597025482954311,multiclass decision score (logit/margin),27
+first_semester,Graduate,Nacionality,0.027832925566766094,0.0068026767512460095,multiclass decision score (logit/margin),24
+first_semester,Graduate,Mother's qualification,0.2902789702881188,-0.02195839048432077,multiclass decision score (logit/margin),7
+first_semester,Graduate,Father's qualification,0.200587587424695,-0.03782801347863962,multiclass decision score (logit/margin),11
+first_semester,Graduate,Mother's occupation,0.2270468058166634,0.06588111724033577,multiclass decision score (logit/margin),10
+first_semester,Graduate,Father's occupation,0.29757973278437605,0.00770357936284236,multiclass decision score (logit/margin),6
+first_semester,Graduate,Admission grade,0.05028309234202102,0.016570856266795258,multiclass decision score (logit/margin),22
+first_semester,Graduate,Displaced,0.08403973819761085,0.0009586281923681889,multiclass decision score (logit/margin),17
+first_semester,Graduate,Educational special needs,0.003026168001249954,-0.003026168001249954,multiclass decision score (logit/margin),29
+first_semester,Graduate,Debtor,0.15385660109559743,-0.017287258550067124,multiclass decision score (logit/margin),13
+first_semester,Graduate,Tuition fees up to date,0.31407760070488483,0.02707565523317978,multiclass decision score (logit/margin),5
+first_semester,Graduate,Gender,0.1151931362516174,0.0029040286449987587,multiclass decision score (logit/margin),15
+first_semester,Graduate,Scholarship holder,0.18849637867574154,0.03406561060404968,multiclass decision score (logit/margin),12
+first_semester,Graduate,Age at enrollment,0.0769156588072283,-0.016419376880100905,multiclass decision score (logit/margin),19
+first_semester,Graduate,International,0.0032827816441935863,0.002694531901454661,multiclass decision score (logit/margin),28
+first_semester,Graduate,Unemployment rate,0.07580587663274387,0.0028833167662340787,multiclass decision score (logit/margin),20
+first_semester,Graduate,Inflation rate,0.005895980904983089,0.0003393646698133187,multiclass decision score (logit/margin),26
+first_semester,Graduate,GDP,0.00136819009359347,0.00042588163375722066,multiclass decision score (logit/margin),30
+first_semester,Graduate,Curricular units 1st sem (credited),0.07878697563436185,0.0066503405451050135,multiclass decision score (logit/margin),18
+first_semester,Graduate,Curricular units 1st sem (enrolled),0.5967319163920659,0.009471935180826454,multiclass decision score (logit/margin),3
+first_semester,Graduate,Curricular units 1st sem (evaluations),0.22857906158039687,-0.0008096070658101458,multiclass decision score (logit/margin),9
+first_semester,Graduate,Curricular units 1st sem (approved),1.7204996756795405,-0.08566157105827527,multiclass decision score (logit/margin),1
+first_semester,Graduate,Curricular units 1st sem (grade),0.40351219335207056,-0.07868858666955424,multiclass decision score (logit/margin),4
+first_semester,Graduate,Curricular units 1st sem (without evaluations),0.07398054067886667,0.062162072562118253,multiclass decision score (logit/margin),21

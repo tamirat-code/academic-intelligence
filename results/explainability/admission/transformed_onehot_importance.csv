@@ -1,0 +1,718 @@
+scenario,class_name,transformed_feature,raw_feature,mean_abs_shap,mean_signed_shap,output_space
+admission,Dropout,Previous qualification (grade),Previous qualification (grade),0.0074583731903089005,5.200892877009054e-06,class probability
+admission,Dropout,Admission grade,Admission grade,0.007257390625065155,-0.001419871388651378,class probability
+admission,Dropout,Age at enrollment,Age at enrollment,0.029921801956872107,0.011615719620324119,class probability
+admission,Dropout,Unemployment rate,Unemployment rate,0.005297754200500396,-0.00026579098531053186,class probability
+admission,Dropout,Inflation rate,Inflation rate,0.0034599655957333144,-0.0005004508112255933,class probability
+admission,Dropout,GDP,GDP,0.0076007929916169555,-0.0001229196116189781,class probability
+admission,Dropout,Marital status_1,Marital status,0.0006588642242408221,0.00010905872745003247,class probability
+admission,Dropout,Marital status_2,Marital status,0.0003285831094233561,0.0003285831094233561,class probability
+admission,Dropout,Marital status_3,Marital status,0.0,0.0,class probability
+admission,Dropout,Marital status_4,Marital status,0.00026152900065606373,6.45148333224778e-05,class probability
+admission,Dropout,Marital status_5,Marital status,0.0,0.0,class probability
+admission,Dropout,Marital status_6,Marital status,0.0,0.0,class probability
+admission,Dropout,Application mode_1,Application mode,0.012628819007630817,0.001953609401053764,class probability
+admission,Dropout,Application mode_2,Application mode,0.0,0.0,class probability
+admission,Dropout,Application mode_5,Application mode,0.00026956607271624004,-0.00026956607271624004,class probability
+admission,Dropout,Application mode_7,Application mode,0.0019276138356609297,0.0006512668688672136,class probability
+admission,Dropout,Application mode_10,Application mode,0.0,0.0,class probability
+admission,Dropout,Application mode_15,Application mode,0.0002054306920881446,-0.0002054306920881446,class probability
+admission,Dropout,Application mode_16,Application mode,0.00015311774594621065,0.00015311774594621065,class probability
+admission,Dropout,Application mode_17,Application mode,0.0023335068744820267,0.00031955120358951623,class probability
+admission,Dropout,Application mode_18,Application mode,0.0008718932752245104,-0.00013180998622596557,class probability
+admission,Dropout,Application mode_26,Application mode,0.0,0.0,class probability
+admission,Dropout,Application mode_27,Application mode,0.0,0.0,class probability
+admission,Dropout,Application mode_39,Application mode,0.011155635473956342,0.003640551185320244,class probability
+admission,Dropout,Application mode_42,Application mode,0.0001678959669581559,0.0001678959669581559,class probability
+admission,Dropout,Application mode_43,Application mode,0.0011443450587029266,0.0004089976876333898,class probability
+admission,Dropout,Application mode_44,Application mode,0.0008837995925683119,-4.3222037673463653e-05,class probability
+admission,Dropout,Application mode_51,Application mode,0.00021217839523080367,-0.00021210118303098695,class probability
+admission,Dropout,Application mode_53,Application mode,0.00021019814227852548,0.00021019814227852548,class probability
+admission,Dropout,Application mode_57,Application mode,0.0,0.0,class probability
+admission,Dropout,Application order_0,Application order,0.0,0.0,class probability
+admission,Dropout,Application order_1,Application order,0.0035743437883001637,-0.00031196345570940354,class probability
+admission,Dropout,Application order_2,Application order,0.0006361225160993759,9.975732902221554e-06,class probability
+admission,Dropout,Application order_3,Application order,0.0005995432616301268,0.0001291210512343496,class probability
+admission,Dropout,Application order_4,Application order,0.0003724674174960528,1.0290621556448893e-05,class probability
+admission,Dropout,Application order_5,Application order,0.00017768326634397515,0.00017768326634397515,class probability
+admission,Dropout,Application order_6,Application order,0.0006650234917330265,8.413329342904653e-05,class probability
+admission,Dropout,Application order_9,Application order,0.0,0.0,class probability
+admission,Dropout,Course_33,Course,0.0,0.0,class probability
+admission,Dropout,Course_171,Course,0.0019790866219363927,-0.0008445894956875948,class probability
+admission,Dropout,Course_8014,Course,0.0008464488636364978,-0.0004125163871415582,class probability
+admission,Dropout,Course_9003,Course,0.0005165832742732222,-0.00016541865017322108,class probability
+admission,Dropout,Course_9070,Course,0.0006304650665815602,-0.0005949103599912352,class probability
+admission,Dropout,Course_9085,Course,0.0011092177094826454,-0.0002210703888495953,class probability
+admission,Dropout,Course_9119,Course,0.0018299858080564604,-0.0013321306214635756,class probability
+admission,Dropout,Course_9130,Course,0.0006508224381843616,0.0006508224381843616,class probability
+admission,Dropout,Course_9147,Course,0.0013020039944176684,-0.0010034448394480098,class probability
+admission,Dropout,Course_9238,Course,0.002416590804550477,0.0017496431273230674,class probability
+admission,Dropout,Course_9254,Course,0.0022619345634896865,-0.0003677955884659879,class probability
+admission,Dropout,Course_9500,Course,0.014256926837453733,-0.001594707131801751,class probability
+admission,Dropout,Course_9556,Course,2.12425172402517e-05,6.2478204501059265e-06,class probability
+admission,Dropout,Course_9670,Course,0.0004990030836834572,0.00021749837599808572,class probability
+admission,Dropout,Course_9773,Course,0.0010010421138418085,0.00016010471470831027,class probability
+admission,Dropout,Course_9853,Course,0.0033196891262355366,0.00011428594348993202,class probability
+admission,Dropout,Course_9991,Course,0.0007463875047791698,2.1166197388382696e-06,class probability
+admission,Dropout,Daytime/evening attendance_0,Daytime/evening attendance,0.0008572338628651406,-0.0005947757962594784,class probability
+admission,Dropout,Daytime/evening attendance_1,Daytime/evening attendance,0.0008049447145362171,-0.0005204633625575876,class probability
+admission,Dropout,Previous qualification_1,Previous qualification,0.0041631197672496205,0.00269540787884271,class probability
+admission,Dropout,Previous qualification_2,Previous qualification,0.0001380416712948284,0.0001380416712948284,class probability
+admission,Dropout,Previous qualification_3,Previous qualification,0.002649976037861495,0.002649976037861495,class probability
+admission,Dropout,Previous qualification_4,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_5,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_6,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_9,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_10,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_12,Previous qualification,5.6631234338961234e-05,5.6631234338961234e-05,class probability
+admission,Dropout,Previous qualification_14,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_15,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_19,Previous qualification,0.0011615977663225968,0.00046359928368432254,class probability
+admission,Dropout,Previous qualification_38,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Previous qualification_39,Previous qualification,0.0008144911338427152,-0.00020923219216424503,class probability
+admission,Dropout,Previous qualification_40,Previous qualification,0.00033120373750696893,0.00033120373750696893,class probability
+admission,Dropout,Previous qualification_42,Previous qualification,8.864211679185407e-05,8.864211679185407e-05,class probability
+admission,Dropout,Previous qualification_43,Previous qualification,0.0,0.0,class probability
+admission,Dropout,Nacionality_1,Nacionality,0.0004837828157111827,-0.00043654256258958966,class probability
+admission,Dropout,Nacionality_2,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_6,Nacionality,1.634148534502923e-05,-1.634148534502923e-05,class probability
+admission,Dropout,Nacionality_11,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_13,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_14,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_21,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_22,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_24,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_25,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_26,Nacionality,4.5637821310972666e-05,-4.5637821310972666e-05,class probability
+admission,Dropout,Nacionality_32,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_41,Nacionality,9.516654395756379e-06,-9.516654395756379e-06,class probability
+admission,Dropout,Nacionality_62,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_100,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_101,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_103,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_105,Nacionality,0.0,0.0,class probability
+admission,Dropout,Nacionality_108,Nacionality,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_1,Mother's qualification,0.0015176144774253387,-0.00019811170814077017,class probability
+admission,Dropout,Mother's qualification_2,Mother's qualification,0.00027953383098190253,5.2829373251890555e-05,class probability
+admission,Dropout,Mother's qualification_3,Mother's qualification,0.0007606952200113985,-4.5584553653008235e-05,class probability
+admission,Dropout,Mother's qualification_4,Mother's qualification,9.349571857751155e-05,9.349571857751155e-05,class probability
+admission,Dropout,Mother's qualification_5,Mother's qualification,1.0202751690047551e-05,1.0202751690047551e-05,class probability
+admission,Dropout,Mother's qualification_6,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_9,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_10,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_11,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_12,Mother's qualification,0.0005066187782466192,0.0001800237567930986,class probability
+admission,Dropout,Mother's qualification_14,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_18,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_19,Mother's qualification,0.0010892440805130579,0.00023586053051707865,class probability
+admission,Dropout,Mother's qualification_22,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_26,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_29,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_30,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_34,Mother's qualification,0.0006528345247073309,0.0006528345247073309,class probability
+admission,Dropout,Mother's qualification_35,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_36,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_37,Mother's qualification,0.0010559695406403469,-1.987835988693489e-06,class probability
+admission,Dropout,Mother's qualification_38,Mother's qualification,0.0006514132508918839,0.00010178301802583313,class probability
+admission,Dropout,Mother's qualification_39,Mother's qualification,9.481486219253081e-06,-9.481486219253081e-06,class probability
+admission,Dropout,Mother's qualification_40,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_41,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_42,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_43,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's qualification_44,Mother's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_1,Father's qualification,0.0009440153420048241,5.1856846974494154e-05,class probability
+admission,Dropout,Father's qualification_2,Father's qualification,0.0002922385570078325,-0.0002922385570078325,class probability
+admission,Dropout,Father's qualification_3,Father's qualification,0.00029413989927466,-3.47287052811932e-05,class probability
+admission,Dropout,Father's qualification_4,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_5,Father's qualification,3.581006864877694e-05,3.581006864877694e-05,class probability
+admission,Dropout,Father's qualification_6,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_9,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_10,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_11,Father's qualification,3.9840885444604095e-06,3.9840885444604095e-06,class probability
+admission,Dropout,Father's qualification_12,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_14,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_18,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_19,Father's qualification,0.0022403288127341952,0.0002676990656920452,class probability
+admission,Dropout,Father's qualification_20,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_22,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_25,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_26,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_27,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_29,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_30,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_31,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_34,Father's qualification,0.0015365538223759104,-0.0007016727879307314,class probability
+admission,Dropout,Father's qualification_35,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_36,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_37,Father's qualification,0.0015759146741790313,0.00021593946355730073,class probability
+admission,Dropout,Father's qualification_38,Father's qualification,0.0019071881922474985,-0.0007021624786890413,class probability
+admission,Dropout,Father's qualification_39,Father's qualification,0.00010529339678622887,-0.00010529339678622887,class probability
+admission,Dropout,Father's qualification_40,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_41,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_42,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_43,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Father's qualification_44,Father's qualification,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_0,Mother's occupation,0.0014802480507520447,0.0014802480507520447,class probability
+admission,Dropout,Mother's occupation_1,Mother's occupation,0.00010626946680003245,1.3476043212391282e-05,class probability
+admission,Dropout,Mother's occupation_2,Mother's occupation,0.0004208914336630621,0.00012140914052907464,class probability
+admission,Dropout,Mother's occupation_3,Mother's occupation,0.001155128989874154,0.00019632236506646094,class probability
+admission,Dropout,Mother's occupation_4,Mother's occupation,0.0010071243312154581,-0.0003910732579651946,class probability
+admission,Dropout,Mother's occupation_5,Mother's occupation,0.0013806323606621216,-0.0003868702675869265,class probability
+admission,Dropout,Mother's occupation_6,Mother's occupation,0.00012347741108137536,0.00010521845858309367,class probability
+admission,Dropout,Mother's occupation_7,Mother's occupation,0.0011976074653231928,-0.00043580938239769424,class probability
+admission,Dropout,Mother's occupation_8,Mother's occupation,6.765415780865556e-05,1.970645773027442e-05,class probability
+admission,Dropout,Mother's occupation_9,Mother's occupation,0.0016964819455640105,-0.0005553861889097191,class probability
+admission,Dropout,Mother's occupation_10,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_90,Mother's occupation,0.0011912529885456003,0.0011912529885456003,class probability
+admission,Dropout,Mother's occupation_99,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_122,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_123,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_131,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_132,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_134,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_141,Mother's occupation,4.276893304921503e-05,4.276893304921503e-05,class probability
+admission,Dropout,Mother's occupation_143,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_144,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_151,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_152,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_153,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_171,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_173,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_175,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_191,Mother's occupation,0.000431848857836546,-0.000431848857836546,class probability
+admission,Dropout,Mother's occupation_192,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_193,Mother's occupation,0.0,0.0,class probability
+admission,Dropout,Mother's occupation_194,Mother's occupation,4.561785326237206e-05,4.561785326237206e-05,class probability
+admission,Dropout,Father's occupation_0,Father's occupation,0.0025105320650070217,0.0006982269266431389,class probability
+admission,Dropout,Father's occupation_1,Father's occupation,0.0002808925221845845,-0.0001534190805811835,class probability
+admission,Dropout,Father's occupation_2,Father's occupation,0.00013805397153994977,-6.712279483783418e-05,class probability
+admission,Dropout,Father's occupation_3,Father's occupation,0.0006404078801521779,-0.0004211420901782003,class probability
+admission,Dropout,Father's occupation_4,Father's occupation,0.0008182387646477891,0.0002801538599130841,class probability
+admission,Dropout,Father's occupation_5,Father's occupation,0.0010614865361889213,-4.520578768876035e-06,class probability
+admission,Dropout,Father's occupation_6,Father's occupation,0.00022279309069874479,0.00013315982677761796,class probability
+admission,Dropout,Father's occupation_7,Father's occupation,0.00091052715600351,-5.453700166252167e-05,class probability
+admission,Dropout,Father's occupation_8,Father's occupation,0.00037158916086298013,7.041535400293658e-05,class probability
+admission,Dropout,Father's occupation_9,Father's occupation,0.001317129562815618,-0.00018438782625109242,class probability
+admission,Dropout,Father's occupation_10,Father's occupation,0.0003572561046608656,0.00019334627541056656,class probability
+admission,Dropout,Father's occupation_90,Father's occupation,0.0009621656972951541,0.0009621656972951541,class probability
+admission,Dropout,Father's occupation_99,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_101,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_102,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_103,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_112,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_122,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_123,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_131,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_134,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_135,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_141,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_143,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_144,Father's occupation,6.565898927133445e-05,-6.565898927133445e-05,class probability
+admission,Dropout,Father's occupation_151,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_152,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_153,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_154,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_161,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_163,Father's occupation,1.8580525863432773e-05,-1.8580525863432773e-05,class probability
+admission,Dropout,Father's occupation_171,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_172,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_175,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_181,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_182,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_183,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_192,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_193,Father's occupation,0.0001436891769199738,0.0001436891769199738,class probability
+admission,Dropout,Father's occupation_194,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Father's occupation_195,Father's occupation,0.0,0.0,class probability
+admission,Dropout,Displaced_0,Displaced,0.0023339188090138133,0.00011517435399050133,class probability
+admission,Dropout,Displaced_1,Displaced,0.0022023431802857584,0.00014985042442081575,class probability
+admission,Dropout,Educational special needs_0,Educational special needs,3.9604483394586826e-05,3.9604483394586826e-05,class probability
+admission,Dropout,Educational special needs_1,Educational special needs,7.028793972508053e-05,7.028793972508053e-05,class probability
+admission,Dropout,Debtor_0,Debtor,0.007840944998097583,0.0006423157810153485,class probability
+admission,Dropout,Debtor_1,Debtor,0.007190152379164927,0.0006829701650618836,class probability
+admission,Dropout,Tuition fees up to date_0,Tuition fees up to date,0.03397457271881641,-0.0035360500931067847,class probability
+admission,Dropout,Tuition fees up to date_1,Tuition fees up to date,0.032580758843291945,-0.0035300891263515036,class probability
+admission,Dropout,Gender_0,Gender,0.012956141597235996,-0.0007572427460597269,class probability
+admission,Dropout,Gender_1,Gender,0.013967859365031563,-0.0010000075285573214,class probability
+admission,Dropout,Scholarship holder_0,Scholarship holder,0.01752594686727856,-0.0026427384502363295,class probability
+admission,Dropout,Scholarship holder_1,Scholarship holder,0.015920548468304905,-0.002017071406866512,class probability
+admission,Dropout,International_0,International,0.0004088049403071715,-0.0004088049403071715,class probability
+admission,Dropout,International_1,International,0.00037324363412445205,-0.00037324363412445205,class probability
+admission,Enrolled,Previous qualification (grade),Previous qualification (grade),0.010328994197002695,-0.0006133436182902551,class probability
+admission,Enrolled,Admission grade,Admission grade,0.010673682912871376,-0.0021893712747357774,class probability
+admission,Enrolled,Age at enrollment,Age at enrollment,0.010634867819781622,-0.003948849542047787,class probability
+admission,Enrolled,Unemployment rate,Unemployment rate,0.008322484121080578,0.0013839103127014979,class probability
+admission,Enrolled,Inflation rate,Inflation rate,0.004247373001678834,0.0009299908979492991,class probability
+admission,Enrolled,GDP,GDP,0.008387190225674405,0.0022144983298623237,class probability
+admission,Enrolled,Marital status_1,Marital status,0.00070094509362963,-0.00025035983270247205,class probability
+admission,Enrolled,Marital status_2,Marital status,0.0005814909774375478,-0.0005814909774375478,class probability
+admission,Enrolled,Marital status_3,Marital status,0.0,0.0,class probability
+admission,Enrolled,Marital status_4,Marital status,0.0003449951593034597,6.823173266318011e-07,class probability
+admission,Enrolled,Marital status_5,Marital status,0.0,0.0,class probability
+admission,Enrolled,Marital status_6,Marital status,0.0,0.0,class probability
+admission,Enrolled,Application mode_1,Application mode,0.006347593372485722,-0.000369075835209589,class probability
+admission,Enrolled,Application mode_2,Application mode,0.0,0.0,class probability
+admission,Enrolled,Application mode_5,Application mode,0.0005879105635587487,0.0005879105635587487,class probability
+admission,Enrolled,Application mode_7,Application mode,0.001761995471293716,-0.0002260942442376447,class probability
+admission,Enrolled,Application mode_10,Application mode,0.0,0.0,class probability
+admission,Enrolled,Application mode_15,Application mode,7.70773808016269e-05,7.70773808016269e-05,class probability
+admission,Enrolled,Application mode_16,Application mode,0.0002141119565764671,-0.0002141119565764671,class probability
+admission,Enrolled,Application mode_17,Application mode,0.002058958526083248,-0.00025942760607656416,class probability
+admission,Enrolled,Application mode_18,Application mode,0.0010767864357946666,1.8022395742876106e-05,class probability
+admission,Enrolled,Application mode_26,Application mode,0.0,0.0,class probability
+admission,Enrolled,Application mode_27,Application mode,0.0,0.0,class probability
+admission,Enrolled,Application mode_39,Application mode,0.003396863494973419,-0.000283550841682656,class probability
+admission,Enrolled,Application mode_42,Application mode,0.00014717450266805036,-0.00014717450266805036,class probability
+admission,Enrolled,Application mode_43,Application mode,0.006690395615667472,-0.0029328499483100593,class probability
+admission,Enrolled,Application mode_44,Application mode,0.001763712434673626,0.0007850094781226992,class probability
+admission,Enrolled,Application mode_51,Application mode,0.00014392158198657198,0.00014392158198657198,class probability
+admission,Enrolled,Application mode_53,Application mode,6.123546623335321e-05,-5.526121559242896e-05,class probability
+admission,Enrolled,Application mode_57,Application mode,0.0,0.0,class probability
+admission,Enrolled,Application order_0,Application order,0.0,0.0,class probability
+admission,Enrolled,Application order_1,Application order,0.007359913129601341,0.00046487720243921333,class probability
+admission,Enrolled,Application order_2,Application order,0.0008260111760159275,-8.05754839109985e-05,class probability
+admission,Enrolled,Application order_3,Application order,0.0012420853910721167,8.26250254350303e-05,class probability
+admission,Enrolled,Application order_4,Application order,0.0021069002781235456,0.0016839144511432602,class probability
+admission,Enrolled,Application order_5,Application order,0.00023239428882950653,-6.458548628383777e-05,class probability
+admission,Enrolled,Application order_6,Application order,0.0024395599748998796,-0.0002678705811981568,class probability
+admission,Enrolled,Application order_9,Application order,0.0,0.0,class probability
+admission,Enrolled,Course_33,Course,0.0,0.0,class probability
+admission,Enrolled,Course_171,Course,0.0010693841769869373,0.0005404279465203545,class probability
+admission,Enrolled,Course_8014,Course,0.00041094333991799445,-0.0002971485033453008,class probability
+admission,Enrolled,Course_9003,Course,0.0003315790248807387,5.592669103538118e-05,class probability
+admission,Enrolled,Course_9070,Course,0.0003490841653899047,0.00022103659191095127,class probability
+admission,Enrolled,Course_9085,Course,0.0013520737868745899,0.0007014354561861417,class probability
+admission,Enrolled,Course_9119,Course,0.009353642363940632,-0.004149774495812225,class probability
+admission,Enrolled,Course_9130,Course,0.00043337516567712404,-0.00043337516567712404,class probability
+admission,Enrolled,Course_9147,Course,0.006253023336656443,0.003623667014669238,class probability
+admission,Enrolled,Course_9238,Course,0.005183913542892513,0.0035624803558114357,class probability
+admission,Enrolled,Course_9254,Course,0.0015002393368744957,0.0003275479339496924,class probability
+admission,Enrolled,Course_9500,Course,0.009759323227002143,0.0007443281396011642,class probability
+admission,Enrolled,Course_9556,Course,0.00011443308363775865,0.00011443308363775865,class probability
+admission,Enrolled,Course_9670,Course,0.0006674445732218392,-0.00038660785443158025,class probability
+admission,Enrolled,Course_9773,Course,0.0028960907238136098,0.0009116468584584934,class probability
+admission,Enrolled,Course_9853,Course,0.002037729058753681,-0.0001841251059776814,class probability
+admission,Enrolled,Course_9991,Course,0.0011618859566866876,0.0006983388333239198,class probability
+admission,Enrolled,Daytime/evening attendance_0,Daytime/evening attendance,0.0006534054524709316,0.00038004212818496756,class probability
+admission,Enrolled,Daytime/evening attendance_1,Daytime/evening attendance,0.0006762532566466488,0.00029415343383572566,class probability
+admission,Enrolled,Previous qualification_1,Previous qualification,0.004148525256340293,-0.002040956761001356,class probability
+admission,Enrolled,Previous qualification_2,Previous qualification,7.180733717821871e-05,-7.180733717821871e-05,class probability
+admission,Enrolled,Previous qualification_3,Previous qualification,0.0023817515907203954,-0.0023817515907203954,class probability
+admission,Enrolled,Previous qualification_4,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_5,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_6,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_9,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_10,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_12,Previous qualification,4.0089688863036846e-05,-4.0089688863036846e-05,class probability
+admission,Enrolled,Previous qualification_14,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_15,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_19,Previous qualification,0.0006947820560999567,-0.000309931718318255,class probability
+admission,Enrolled,Previous qualification_38,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Previous qualification_39,Previous qualification,0.001355463107786266,0.0006493392593123085,class probability
+admission,Enrolled,Previous qualification_40,Previous qualification,0.0001438770389968677,-0.0001438770389968677,class probability
+admission,Enrolled,Previous qualification_42,Previous qualification,7.665282654649537e-05,6.763601074255718e-05,class probability
+admission,Enrolled,Previous qualification_43,Previous qualification,0.0,0.0,class probability
+admission,Enrolled,Nacionality_1,Nacionality,0.00046580840106109634,0.00046580840106109634,class probability
+admission,Enrolled,Nacionality_2,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_6,Nacionality,3.508428114409307e-05,3.508428114409307e-05,class probability
+admission,Enrolled,Nacionality_11,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_13,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_14,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_21,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_22,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_24,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_25,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_26,Nacionality,8.09956291816518e-06,8.09956291816518e-06,class probability
+admission,Enrolled,Nacionality_32,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_41,Nacionality,5.886380210079601e-06,-5.886380210079601e-06,class probability
+admission,Enrolled,Nacionality_62,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_100,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_101,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_103,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_105,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Nacionality_108,Nacionality,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_1,Mother's qualification,0.0016921572304134666,0.00032832548144757996,class probability
+admission,Enrolled,Mother's qualification_2,Mother's qualification,0.0003804423901080367,4.9850035181109394e-05,class probability
+admission,Enrolled,Mother's qualification_3,Mother's qualification,0.0015204530567995824,-6.261705354308418e-06,class probability
+admission,Enrolled,Mother's qualification_4,Mother's qualification,7.35801067840898e-05,-7.322943108283231e-05,class probability
+admission,Enrolled,Mother's qualification_5,Mother's qualification,9.911750758891248e-06,9.911750758891248e-06,class probability
+admission,Enrolled,Mother's qualification_6,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_9,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_10,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_11,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_12,Mother's qualification,0.00038159291070580064,-0.0001906971980489895,class probability
+admission,Enrolled,Mother's qualification_14,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_18,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_19,Mother's qualification,0.0013153774310682247,-0.000500705172723975,class probability
+admission,Enrolled,Mother's qualification_22,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_26,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_29,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_30,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_34,Mother's qualification,0.0004888583722993821,-0.0004888583722993821,class probability
+admission,Enrolled,Mother's qualification_35,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_36,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_37,Mother's qualification,0.001505423397512895,-4.9066760333925555e-05,class probability
+admission,Enrolled,Mother's qualification_38,Mother's qualification,0.0012460782886644843,0.00013009003398106758,class probability
+admission,Enrolled,Mother's qualification_39,Mother's qualification,2.009332657002637e-05,2.009332657002637e-05,class probability
+admission,Enrolled,Mother's qualification_40,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_41,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_42,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_43,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's qualification_44,Mother's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_1,Father's qualification,0.0012322820519952448,0.00031196866430841956,class probability
+admission,Enrolled,Father's qualification_2,Father's qualification,0.0011714310766940891,0.0011714310766940891,class probability
+admission,Enrolled,Father's qualification_3,Father's qualification,0.0004510379351468812,-0.00016428840244305838,class probability
+admission,Enrolled,Father's qualification_4,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_5,Father's qualification,1.1556537179191966e-05,-1.1556537179191966e-05,class probability
+admission,Enrolled,Father's qualification_6,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_9,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_10,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_11,Father's qualification,5.691296649451437e-06,5.691296649451437e-06,class probability
+admission,Enrolled,Father's qualification_12,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_14,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_18,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_19,Father's qualification,0.0018749941217880068,-0.0004320219758502624,class probability
+admission,Enrolled,Father's qualification_20,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_22,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_25,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_26,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_27,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_29,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_30,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_31,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_34,Father's qualification,0.000987154584754361,0.00035528013973685937,class probability
+admission,Enrolled,Father's qualification_35,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_36,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_37,Father's qualification,0.0018742619854318597,-0.00025260860435687783,class probability
+admission,Enrolled,Father's qualification_38,Father's qualification,0.0014337081889469567,0.0006608408215812418,class probability
+admission,Enrolled,Father's qualification_39,Father's qualification,0.00028943637867685,0.00028943637867685,class probability
+admission,Enrolled,Father's qualification_40,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_41,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_42,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_43,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Father's qualification_44,Father's qualification,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_0,Mother's occupation,0.0012877909300789087,-0.0012877909300789087,class probability
+admission,Enrolled,Mother's occupation_1,Mother's occupation,5.739241113058437e-05,-9.464184512353314e-06,class probability
+admission,Enrolled,Mother's occupation_2,Mother's occupation,0.0009126393927245527,0.0003843936420799132,class probability
+admission,Enrolled,Mother's occupation_3,Mother's occupation,0.0015034990731808927,-5.164035597725149e-05,class probability
+admission,Enrolled,Mother's occupation_4,Mother's occupation,0.0014458200742065582,0.0003038449962682483,class probability
+admission,Enrolled,Mother's occupation_5,Mother's occupation,0.002039699496235684,0.00013385302545251395,class probability
+admission,Enrolled,Mother's occupation_6,Mother's occupation,0.00033898701530095767,-0.00033898701530095767,class probability
+admission,Enrolled,Mother's occupation_7,Mother's occupation,0.0009760608120496016,0.0006234235993947032,class probability
+admission,Enrolled,Mother's occupation_8,Mother's occupation,0.0002141204924286752,-0.0002141204924286752,class probability
+admission,Enrolled,Mother's occupation_9,Mother's occupation,0.00195152820901097,0.00044875218783572485,class probability
+admission,Enrolled,Mother's occupation_10,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_90,Mother's occupation,0.0008483355243700536,-0.0008483355243700536,class probability
+admission,Enrolled,Mother's occupation_99,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_122,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_123,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_131,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_132,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_134,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_141,Mother's occupation,0.00010307958997549982,-0.00010307958997549982,class probability
+admission,Enrolled,Mother's occupation_143,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_144,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_151,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_152,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_153,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_171,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_173,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_175,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_191,Mother's occupation,0.0005410753406413783,0.0005410753406413783,class probability
+admission,Enrolled,Mother's occupation_192,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_193,Mother's occupation,0.0,0.0,class probability
+admission,Enrolled,Mother's occupation_194,Mother's occupation,0.00019476187531701592,-0.00019476187531701592,class probability
+admission,Enrolled,Father's occupation_0,Father's occupation,0.0021155464068482385,-0.0008963523734143808,class probability
+admission,Enrolled,Father's occupation_1,Father's occupation,0.00021509886997636291,0.00013610753407598597,class probability
+admission,Enrolled,Father's occupation_2,Father's occupation,0.0006413301473556901,0.00025380475124661504,class probability
+admission,Enrolled,Father's occupation_3,Father's occupation,0.0016099531658378935,0.0007210869639915078,class probability
+admission,Enrolled,Father's occupation_4,Father's occupation,0.0007003132726584363,-5.884633862160383e-05,class probability
+admission,Enrolled,Father's occupation_5,Father's occupation,0.0019236808513209938,-0.0004173285606990571,class probability
+admission,Enrolled,Father's occupation_6,Father's occupation,0.0002220097125162376,-0.00011880140801326683,class probability
+admission,Enrolled,Father's occupation_7,Father's occupation,0.0011510875723186422,0.0005183266359187058,class probability
+admission,Enrolled,Father's occupation_8,Father's occupation,0.00045075999657700474,-0.00022062766909626463,class probability
+admission,Enrolled,Father's occupation_9,Father's occupation,0.0022520928109293096,0.0004158582896957523,class probability
+admission,Enrolled,Father's occupation_10,Father's occupation,0.0006388354360625083,-0.00014942404727515924,class probability
+admission,Enrolled,Father's occupation_90,Father's occupation,0.0008287075853164478,-0.0008287075853164478,class probability
+admission,Enrolled,Father's occupation_99,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_101,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_102,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_103,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_112,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_122,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_123,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_131,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_134,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_135,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_141,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_143,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_144,Father's occupation,0.00011817675843337417,0.00011817675843337417,class probability
+admission,Enrolled,Father's occupation_151,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_152,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_153,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_154,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_161,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_163,Father's occupation,2.6256344049384265e-05,2.6256344049384265e-05,class probability
+admission,Enrolled,Father's occupation_171,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_172,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_175,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_181,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_182,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_183,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_192,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_193,Father's occupation,0.00029929100727780746,-0.00029929100727780746,class probability
+admission,Enrolled,Father's occupation_194,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Father's occupation_195,Father's occupation,0.0,0.0,class probability
+admission,Enrolled,Displaced_0,Displaced,0.002737379224399329,6.205163638596532e-06,class probability
+admission,Enrolled,Displaced_1,Displaced,0.0024282159706678986,-0.00019074808050354637,class probability
+admission,Enrolled,Educational special needs_0,Educational special needs,6.238585925916648e-05,6.238585925916648e-05,class probability
+admission,Enrolled,Educational special needs_1,Educational special needs,7.960006473366148e-05,7.960006473366148e-05,class probability
+admission,Enrolled,Debtor_0,Debtor,0.0024015504067447764,0.0014371357456124491,class probability
+admission,Enrolled,Debtor_1,Debtor,0.00238437975927626,0.001379090813783165,class probability
+admission,Enrolled,Tuition fees up to date_0,Tuition fees up to date,0.011722802318510027,0.0013649209534760932,class probability
+admission,Enrolled,Tuition fees up to date_1,Tuition fees up to date,0.010947728913462271,0.0010219518129695878,class probability
+admission,Enrolled,Gender_0,Gender,0.006261777199454652,0.00034135571637733744,class probability
+admission,Enrolled,Gender_1,Gender,0.00633191513147194,0.0005167444003604612,class probability
+admission,Enrolled,Scholarship holder_0,Scholarship holder,0.01626290328599039,-0.0034673083447562315,class probability
+admission,Enrolled,Scholarship holder_1,Scholarship holder,0.014544258719083221,-0.003488739129979103,class probability
+admission,Enrolled,International_0,International,0.0005040755690217014,0.0005040755690217014,class probability
+admission,Enrolled,International_1,International,0.0004302398973147953,0.0004302398973147953,class probability
+admission,Graduate,Previous qualification (grade),Previous qualification (grade),0.011311240065017953,0.0006081426904258018,class probability
+admission,Graduate,Admission grade,Admission grade,0.014210122812068243,0.0036092426407017017,class probability
+admission,Graduate,Age at enrollment,Age at enrollment,0.02419816951152601,-0.007666870231266497,class probability
+admission,Graduate,Unemployment rate,Unemployment rate,0.004933031265375819,-0.0011181193568457705,class probability
+admission,Graduate,Inflation rate,Inflation rate,0.0038359783117718586,-0.0004295401066115578,class probability
+admission,Graduate,GDP,GDP,0.008509575677354013,-0.002091578721471792,class probability
+admission,Graduate,Marital status_1,Marital status,0.0005801448638653281,0.00014130108423882594,class probability
+admission,Graduate,Marital status_2,Marital status,0.0002529078453933269,0.0002529078453933269,class probability
+admission,Graduate,Marital status_3,Marital status,0.0,0.0,class probability
+admission,Graduate,Marital status_4,Marital status,0.0001378975770902476,-6.51971482090085e-05,class probability
+admission,Graduate,Marital status_5,Marital status,0.0,0.0,class probability
+admission,Graduate,Marital status_6,Marital status,0.0,0.0,class probability
+admission,Graduate,Application mode_1,Application mode,0.015637371955667244,-0.001584533493985489,class probability
+admission,Graduate,Application mode_2,Application mode,0.0,0.0,class probability
+admission,Graduate,Application mode_5,Application mode,0.00031834452175851777,-0.00031834452175851777,class probability
+admission,Graduate,Application mode_7,Application mode,0.00045753019297252597,-0.00042517263709365396,class probability
+admission,Graduate,Application mode_10,Application mode,0.0,0.0,class probability
+admission,Graduate,Application mode_15,Application mode,0.0001283533017085069,0.0001283533017085069,class probability
+admission,Graduate,Application mode_16,Application mode,8.15727064284191e-05,6.099421866342899e-05,class probability
+admission,Graduate,Application mode_17,Application mode,0.0013249481303354202,-6.012357452564308e-05,class probability
+admission,Graduate,Application mode_18,Application mode,0.0002941772507803535,0.00011378759424280525,class probability
+admission,Graduate,Application mode_26,Application mode,0.0,0.0,class probability
+admission,Graduate,Application mode_27,Application mode,0.0,0.0,class probability
+admission,Graduate,Application mode_39,Application mode,0.010094199035538896,-0.0033570004397108747,class probability
+admission,Graduate,Application mode_42,Application mode,2.072146979364325e-05,-2.072146979364325e-05,class probability
+admission,Graduate,Application mode_43,Application mode,0.005926794069490084,0.0025238523458400797,class probability
+admission,Graduate,Application mode_44,Application mode,0.000884874231963761,-0.0007417874622259027,class probability
+admission,Graduate,Application mode_51,Application mode,7.49457204882994e-05,6.817960690196084e-05,class probability
+admission,Graduate,Application mode_53,Application mode,0.00015493691528145403,-0.00015493691528145403,class probability
+admission,Graduate,Application mode_57,Application mode,0.0,0.0,class probability
+admission,Graduate,Application order_0,Application order,0.0,0.0,class probability
+admission,Graduate,Application order_1,Application order,0.004053233628762965,-0.00015291375406556982,class probability
+admission,Graduate,Application order_2,Application order,0.0006112493642974738,7.059977042012753e-05,class probability
+admission,Graduate,Application order_3,Application order,0.0010346838134353956,-0.00021174609836580824,class probability
+admission,Graduate,Application order_4,Application order,0.001903710222245378,-0.0016942050002014366,class probability
+admission,Graduate,Application order_5,Application order,0.00020353721140717315,-0.00011309779852329564,class probability
+admission,Graduate,Application order_6,Application order,0.0018606879829616446,0.00018373727831228794,class probability
+admission,Graduate,Application order_9,Application order,0.0,0.0,class probability
+admission,Graduate,Course_33,Course,0.0,0.0,class probability
+admission,Graduate,Course_171,Course,0.001044624827526972,0.0003041615665755896,class probability
+admission,Graduate,Course_8014,Course,0.001241231372701737,0.000709664882194124,class probability
+admission,Graduate,Course_9003,Course,0.0003201734229365391,0.00010949195463654844,class probability
+admission,Graduate,Course_9070,Course,0.0004929672701890539,0.00037387372691447023,class probability
+admission,Graduate,Course_9085,Course,0.0005870147669291074,-0.0004803650967515649,class probability
+admission,Graduate,Course_9119,Course,0.010303575483720306,0.005481905251295292,class probability
+admission,Graduate,Course_9130,Course,0.00021744730191601723,-0.00021744730191601723,class probability
+admission,Graduate,Course_9147,Course,0.005891926549659444,-0.002620222314560422,class probability
+admission,Graduate,Course_9238,Course,0.007471904828573725,-0.0053121232771098075,class probability
+admission,Graduate,Course_9254,Course,0.0008347119219719231,4.024767418727305e-05,class probability
+admission,Graduate,Course_9500,Course,0.023799690269934552,0.0008503789287743729,class probability
+admission,Graduate,Course_9556,Course,0.00012068091591234571,-0.00012068091591234571,class probability
+admission,Graduate,Course_9670,Course,0.00044068562201425224,0.00016910949959332238,class probability
+admission,Graduate,Course_9773,Course,0.002041079437920046,-0.0010717515201476226,class probability
+admission,Graduate,Course_9853,Course,0.005158009599707122,6.983917475340617e-05,class probability
+admission,Graduate,Course_9991,Course,0.0017081392294640645,-0.0007004554768381549,class probability
+admission,Graduate,Daytime/evening attendance_0,Daytime/evening attendance,0.0004293608261649516,0.000214733655306425,class probability
+admission,Graduate,Daytime/evening attendance_1,Daytime/evening attendance,0.0005612850260147427,0.00022630991524043588,class probability
+admission,Graduate,Previous qualification_1,Previous qualification,0.001098934176616392,-0.0006544512177508358,class probability
+admission,Graduate,Previous qualification_2,Previous qualification,6.623434065069753e-05,-6.623434065069753e-05,class probability
+admission,Graduate,Previous qualification_3,Previous qualification,0.00042242424371383223,-0.0002682245551916335,class probability
+admission,Graduate,Previous qualification_4,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_5,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_6,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_9,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_10,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_12,Previous qualification,1.654154859886761e-05,-1.654154859886761e-05,class probability
+admission,Graduate,Previous qualification_14,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_15,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_19,Previous qualification,0.0004760290905504273,-0.0001536675797371232,class probability
+admission,Graduate,Previous qualification_38,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Previous qualification_39,Previous qualification,0.0005456587457779008,-0.0004401070994489691,class probability
+admission,Graduate,Previous qualification_40,Previous qualification,0.00018732669894539546,-0.00018732669894539546,class probability
+admission,Graduate,Previous qualification_42,Previous qualification,0.00015627812490994007,-0.00015627812490994007,class probability
+admission,Graduate,Previous qualification_43,Previous qualification,0.0,0.0,class probability
+admission,Graduate,Nacionality_1,Nacionality,7.111637054226481e-05,-2.926587012904359e-05,class probability
+admission,Graduate,Nacionality_2,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_6,Nacionality,1.8742796387477433e-05,-1.8742796387477433e-05,class probability
+admission,Graduate,Nacionality_11,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_13,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_14,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_21,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_22,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_24,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_25,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_26,Nacionality,3.753825800248267e-05,3.753825800248267e-05,class probability
+admission,Graduate,Nacionality_32,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_41,Nacionality,1.5403032552378e-05,1.5403032552378e-05,class probability
+admission,Graduate,Nacionality_62,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_100,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_101,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_103,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_105,Nacionality,0.0,0.0,class probability
+admission,Graduate,Nacionality_108,Nacionality,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_1,Mother's qualification,0.0012589864966941105,-0.0001302137453342734,class probability
+admission,Graduate,Mother's qualification_2,Mother's qualification,0.00015535263234982307,-0.00010267941137263891,class probability
+admission,Graduate,Mother's qualification_3,Mother's qualification,0.0012498784150474461,5.184627349209015e-05,class probability
+admission,Graduate,Mother's qualification_4,Mother's qualification,2.8740390440683917e-05,-2.0266282144539806e-05,class probability
+admission,Graduate,Mother's qualification_5,Mother's qualification,2.0114504560229695e-05,-2.0114504560229695e-05,class probability
+admission,Graduate,Mother's qualification_6,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_9,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_10,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_11,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_12,Mother's qualification,0.0001345405748553903,1.067343707641536e-05,class probability
+admission,Graduate,Mother's qualification_14,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_18,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_19,Mother's qualification,0.0007915839729399308,0.00026484468741886855,class probability
+admission,Graduate,Mother's qualification_22,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_26,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_29,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_30,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_34,Mother's qualification,0.00016397619027375541,-0.00016397619027375541,class probability
+admission,Graduate,Mother's qualification_35,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_36,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_37,Mother's qualification,0.0011684429705318567,5.105453657921858e-05,class probability
+admission,Graduate,Mother's qualification_38,Mother's qualification,0.0013628235164101405,-0.00023187303586940253,class probability
+admission,Graduate,Mother's qualification_39,Mother's qualification,1.0611840687623178e-05,-1.0611840687623178e-05,class probability
+admission,Graduate,Mother's qualification_40,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_41,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_42,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_43,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's qualification_44,Mother's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_1,Father's qualification,0.0008555290892204279,-0.0003638254713007988,class probability
+admission,Graduate,Father's qualification_2,Father's qualification,0.0008791925826467622,-0.0008791925826467622,class probability
+admission,Graduate,Father's qualification_3,Father's qualification,0.0003237183979007053,0.0001990171029553524,class probability
+admission,Graduate,Father's qualification_4,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_5,Father's qualification,2.425353478572476e-05,-2.425353478572476e-05,class probability
+admission,Graduate,Father's qualification_6,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_9,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_10,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_11,Father's qualification,9.675384669831314e-06,-9.675384669831314e-06,class probability
+admission,Graduate,Father's qualification_12,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_14,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_18,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_19,Father's qualification,0.001327202835560144,0.00016432292545834288,class probability
+admission,Graduate,Father's qualification_20,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_22,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_25,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_26,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_27,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_29,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_30,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_31,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_34,Father's qualification,0.0005493993037358509,0.0003463926710584794,class probability
+admission,Graduate,Father's qualification_35,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_36,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_37,Father's qualification,0.0010893087518586968,3.666908943509546e-05,class probability
+admission,Graduate,Father's qualification_38,Father's qualification,0.001097838116227883,4.1321618236798384e-05,class probability
+admission,Graduate,Father's qualification_39,Father's qualification,0.00018414299970572756,-0.00018414299970572756,class probability
+admission,Graduate,Father's qualification_40,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_41,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_42,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_43,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Father's qualification_44,Father's qualification,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_0,Mother's occupation,0.00019245718452896515,-0.00019245718452896515,class probability
+admission,Graduate,Mother's occupation_1,Mother's occupation,8.663900116211474e-05,-4.01185802334996e-06,class probability
+admission,Graduate,Mother's occupation_2,Mother's occupation,0.0012271125296027014,-0.0005058027945366654,class probability
+admission,Graduate,Mother's occupation_3,Mother's occupation,0.0006150391115698019,-0.00014468199683524276,class probability
+admission,Graduate,Mother's occupation_4,Mother's occupation,0.001413602058400596,8.722825828372321e-05,class probability
+admission,Graduate,Mother's occupation_5,Mother's occupation,0.0010502935186436696,0.00025301726494626785,class probability
+admission,Graduate,Mother's occupation_6,Mother's occupation,0.0002337685355149925,0.0002337685355149925,class probability
+admission,Graduate,Mother's occupation_7,Mother's occupation,0.0014323956864469298,-0.00018761420701684953,class probability
+admission,Graduate,Mother's occupation_8,Mother's occupation,0.00019441404660420225,0.00019441404660420225,class probability
+admission,Graduate,Mother's occupation_9,Mother's occupation,0.002254091908884007,0.00010663401132447559,class probability
+admission,Graduate,Mother's occupation_10,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_90,Mother's occupation,0.00034291752134895883,-0.00034291752134895883,class probability
+admission,Graduate,Mother's occupation_99,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_122,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_123,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_131,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_132,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_134,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_141,Mother's occupation,6.0310657325451885e-05,6.0310657325451885e-05,class probability
+admission,Graduate,Mother's occupation_143,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_144,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_151,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_152,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_153,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_171,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_173,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_175,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_191,Mother's occupation,0.00010922650974877074,-0.00010922650974877074,class probability
+admission,Graduate,Mother's occupation_192,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_193,Mother's occupation,0.0,0.0,class probability
+admission,Graduate,Mother's occupation_194,Mother's occupation,0.0001491440319808101,0.0001491440319808101,class probability
+admission,Graduate,Father's occupation_0,Father's occupation,0.0005023773637510916,0.00019812540637268754,class probability
+admission,Graduate,Father's occupation_1,Father's occupation,8.18504589612306e-05,1.731154396596916e-05,class probability
+admission,Graduate,Father's occupation_2,Father's occupation,0.0005255352505450166,-0.0001866819733766259,class probability
+admission,Graduate,Father's occupation_3,Father's occupation,0.0012071388313193744,-0.00029994484003228436,class probability
+admission,Graduate,Father's occupation_4,Father's occupation,0.0008508608973828562,-0.00022130752971327854,class probability
+admission,Graduate,Father's occupation_5,Father's occupation,0.0014285094176011192,0.0004218491725022193,class probability
+admission,Graduate,Father's occupation_6,Father's occupation,0.00024393881397420384,-1.4358425630771038e-05,class probability
+admission,Graduate,Father's occupation_7,Father's occupation,0.0010413243766804739,-0.000463789599849927,class probability
+admission,Graduate,Father's occupation_8,Father's occupation,0.0004509976395875178,0.00015021230382778454,class probability
+admission,Graduate,Father's occupation_9,Father's occupation,0.001204810912060253,-0.00023147046995624713,class probability
+admission,Graduate,Father's occupation_10,Father's occupation,0.00038395169376121194,-4.3922235527844566e-05,class probability
+admission,Graduate,Father's occupation_90,Father's occupation,0.00013345816983403394,-0.00013345816983403394,class probability
+admission,Graduate,Father's occupation_99,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_101,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_102,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_103,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_112,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_122,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_123,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_131,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_134,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_135,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_141,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_143,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_144,Father's occupation,5.251777580404585e-05,-5.251777580404585e-05,class probability
+admission,Graduate,Father's occupation_151,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_152,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_153,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_154,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_161,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_163,Father's occupation,7.675820453624948e-06,-7.675820453624948e-06,class probability
+admission,Graduate,Father's occupation_171,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_172,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_175,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_181,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_182,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_183,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_192,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_193,Father's occupation,0.00015560184934810406,0.00015560184934810406,class probability
+admission,Graduate,Father's occupation_194,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Father's occupation_195,Father's occupation,0.0,0.0,class probability
+admission,Graduate,Displaced_0,Displaced,0.001953193987215795,-0.00012137948173793663,class probability
+admission,Graduate,Displaced_1,Displaced,0.002057906720342897,4.089764697639445e-05,class probability
+admission,Graduate,Educational special needs_0,Educational special needs,0.00010199034462428041,-0.00010199034462428041,class probability
+admission,Graduate,Educational special needs_1,Educational special needs,0.00014988800877907343,-0.00014988800877907343,class probability
+admission,Graduate,Debtor_0,Debtor,0.009006050300019105,-0.0020794516124288264,class probability
+admission,Graduate,Debtor_1,Debtor,0.008739576831795427,-0.002062061071484055,class probability
+admission,Graduate,Tuition fees up to date_0,Tuition fees up to date,0.022251771349647183,0.002171129203162541,class probability
+admission,Graduate,Tuition fees up to date_1,Tuition fees up to date,0.02165379354626453,0.0025081373846271957,class probability
+admission,Graduate,Gender_0,Gender,0.016927726990291048,0.0004158870261623703,class probability
+admission,Graduate,Gender_1,Gender,0.017976033557352295,0.0004832630995138137,class probability
+admission,Graduate,Scholarship holder_0,Scholarship holder,0.03340781644195313,0.006110046675233237,class probability
+admission,Graduate,Scholarship holder_1,Scholarship holder,0.030188052381545226,0.005505810373485503,class probability
+admission,Graduate,International_0,International,0.00010707490682746736,-9.527064957922521e-05,class probability
+admission,Graduate,International_1,International,7.709090371223385e-05,-5.699628579576566e-05,class probability

@@ -1,0 +1,73 @@
+scenario,class_name,feature,mean_abs_shap,mean_signed_shap,output_space,rank
+admission,Dropout,Marital status,0.0012489763343202418,0.0005021566701958664,class probability,21
+admission,Dropout,Application mode,0.03216400013344394,0.006643058229912218,class probability,4
+admission,Dropout,Application order,0.006025183741602721,9.924050975663842e-05,class probability,16
+admission,Dropout,Course,0.033387430327842936,-0.003635864423129828,class probability,3
+admission,Dropout,Daytime/evening attendance,0.001662178577401358,-0.0011152391588170657,class probability,20
+admission,Dropout,Previous qualification,0.00940370346520904,0.0062142697681568946,class probability,10
+admission,Dropout,Previous qualification (grade),0.0074583731903089005,5.200892877009054e-06,class probability,13
+admission,Dropout,Nacionality,0.0005552787767629411,-0.0005080385236413479,class probability,23
+admission,Dropout,Mother's qualification,0.0066271036599046896,0.0010718640895610654,class probability,15
+admission,Dropout,Father's qualification,0.00893546685380342,-0.00126080639227795,class probability,11
+admission,Dropout,Mother's occupation,0.01034700424543784,0.0010150323360344456,class probability,8
+admission,Dropout,Father's occupation,0.009819001204112058,0.0015117882295479963,class probability,9
+admission,Dropout,Admission grade,0.007257390625065155,-0.001419871388651378,class probability,14
+admission,Dropout,Displaced,0.004536261989299571,0.00026502477841131695,class probability,18
+admission,Dropout,Educational special needs,0.00010989242311966737,0.00010989242311966737,class probability,24
+admission,Dropout,Debtor,0.01503109737726251,0.001325285946077232,class probability,7
+admission,Dropout,Tuition fees up to date,0.06655533156210836,-0.007066139219458288,class probability,1
+admission,Dropout,Gender,0.026924000962267568,-0.0017572502746170489,class probability,6
+admission,Dropout,Scholarship holder,0.033446495335583463,-0.00465980985710284,class probability,2
+admission,Dropout,Age at enrollment,0.029921801956872107,0.011615719620324119,class probability,5
+admission,Dropout,International,0.0007820485744316236,-0.0007820485744316236,class probability,22
+admission,Dropout,Unemployment rate,0.005297754200500396,-0.00026579098531053186,class probability,17
+admission,Dropout,Inflation rate,0.0034599655957333144,-0.0005004508112255933,class probability,19
+admission,Dropout,GDP,0.0076007929916169555,-0.0001229196116189781,class probability,12
+admission,Enrolled,Marital status,0.0016274312303706376,-0.0008311684928133879,class probability,20
+admission,Enrolled,Application mode,0.024327736802796682,-0.002875604750140937,class probability,3
+admission,Enrolled,Application order,0.014206864238542316,0.001818385127624511,class probability,5
+admission,Enrolled,Course,0.04287416486320709,0.00605023777986062,class probability,1
+admission,Enrolled,Daytime/evening attendance,0.0013296587091175802,0.000674195562020693,class probability,21
+admission,Enrolled,Previous qualification,0.008912948902531529,-0.004271438865023264,class probability,13
+admission,Enrolled,Previous qualification (grade),0.010328994197002695,-0.0006133436182902551,class probability,11
+admission,Enrolled,Nacionality,0.0005148786253334342,0.0005031058649132749,class probability,23
+admission,Enrolled,Mother's qualification,0.008633968261684877,-0.0007705480119047381,class probability,14
+admission,Enrolled,Father's qualification,0.009331554157262893,0.0019341728578175204,class probability,12
+admission,Enrolled,Mother's occupation,0.012414790236651332,-0.000612837176288234,class probability,8
+admission,Enrolled,Father's occupation,0.013193139937478329,-0.0007997617123026628,class probability,6
+admission,Enrolled,Admission grade,0.010673682912871376,-0.0021893712747357774,class probability,9
+admission,Enrolled,Displaced,0.005165595195067227,-0.00018454291686494982,class probability,17
+admission,Enrolled,Educational special needs,0.00014198592399282796,0.00014198592399282796,class probability,24
+admission,Enrolled,Debtor,0.004785930166021036,0.0028162265593956143,class probability,18
+admission,Enrolled,Tuition fees up to date,0.022670531231972296,0.0023868727664456816,class probability,4
+admission,Enrolled,Gender,0.01259369233092659,0.000858100116737799,class probability,7
+admission,Enrolled,Scholarship holder,0.030807162005073618,-0.006956047474735333,class probability,2
+admission,Enrolled,Age at enrollment,0.010634867819781622,-0.003948849542047787,class probability,10
+admission,Enrolled,International,0.0009343154663364967,0.0009343154663364967,class probability,22
+admission,Enrolled,Unemployment rate,0.008322484121080578,0.0013839103127014979,class probability,16
+admission,Enrolled,Inflation rate,0.004247373001678834,0.0009299908979492991,class probability,19
+admission,Enrolled,GDP,0.008387190225674405,0.0022144983298623237,class probability,15
+admission,Graduate,Marital status,0.0009709502863489025,0.0003290117814231444,class probability,21
+admission,Graduate,Application mode,0.03539876950220713,-0.003767453447018396,class probability,4
+admission,Graduate,Application order,0.00966710222311003,-0.0019176256024236948,class probability,10
+admission,Graduate,Course,0.061673862821077216,-0.0024143732443115346,class probability,2
+admission,Graduate,Daytime/evening attendance,0.0009906458521796943,0.00044104357054686075,class probability,20
+admission,Graduate,Previous qualification,0.0029694269697634534,-0.0019428311652334622,class probability,19
+admission,Graduate,Previous qualification (grade),0.011311240065017953,0.0006081426904258018,class probability,9
+admission,Graduate,Nacionality,0.00014280045748460294,4.932624038339644e-06,class probability,24
+admission,Graduate,Mother's qualification,0.006345051504790991,-0.00030131607567587023,class probability,14
+admission,Graduate,Father's qualification,0.006340260996311753,-0.0006733665659647762,class probability,15
+admission,Graduate,Mother's occupation,0.009361412301761973,-0.0004021952660588792,class probability,11
+admission,Graduate,Father's occupation,0.008270549271064158,-0.0007120265641619189,class probability,13
+admission,Graduate,Admission grade,0.014210122812068243,0.0036092426407017017,class probability,8
+admission,Graduate,Displaced,0.004011100707558691,-8.048183476154238e-05,class probability,17
+admission,Graduate,Educational special needs,0.00025187835340335387,-0.00025187835340335387,class probability,22
+admission,Graduate,Debtor,0.01774562713181453,-0.004141512683912882,class probability,7
+admission,Graduate,Tuition fees up to date,0.043905564895911714,0.004679266587789736,class probability,3
+admission,Graduate,Gender,0.03490376054764334,0.0008991501256761842,class probability,5
+admission,Graduate,Scholarship holder,0.06359586882349835,0.011615857048718743,class probability,1
+admission,Graduate,Age at enrollment,0.02419816951152601,-0.007666870231266497,class probability,6
+admission,Graduate,International,0.0001841658105397012,-0.00015226693537499086,class probability,23
+admission,Graduate,Unemployment rate,0.004933031265375819,-0.0011181193568457705,class probability,16
+admission,Graduate,Inflation rate,0.0038359783117718586,-0.0004295401066115578,class probability,18
+admission,Graduate,GDP,0.008509575677354013,-0.002091578721471792,class probability,12

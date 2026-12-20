@@ -1,0 +1,31 @@
+feature,admission_rank,first_semester_rank,first_semester_only
+Admission grade,8.0,22,False
+Age at enrollment,6.0,20,False
+Application mode,4.0,9,False
+Application order,11.0,13,False
+Course,1.0,2,False
+Curricular units 1st sem (approved),,1,True
+Curricular units 1st sem (credited),,14,True
+Curricular units 1st sem (enrolled),,4,True
+Curricular units 1st sem (evaluations),,11,True
+Curricular units 1st sem (grade),,8,True
+Curricular units 1st sem (without evaluations),,21,True
+Daytime/evening attendance,20.0,27,False
+Debtor,7.0,17,False
+Displaced,18.0,19,False
+Educational special needs,24.0,30,False
+Father's occupation,10.0,5,False
+Father's qualification,13.0,3,False
+GDP,14.0,24,False
+Gender,5.0,16,False
+Inflation rate,19.0,29,False
+International,22.0,28,False
+Marital status,21.0,23,False
+Mother's occupation,9.0,7,False
+Mother's qualification,15.0,6,False
+Nacionality,23.0,25,False
+Previous qualification,16.0,18,False
+Previous qualification (grade),12.0,26,False
+Scholarship holder,3.0,15,False
+Tuition fees up to date,2.0,10,False
+Unemployment rate,17.0,12,False

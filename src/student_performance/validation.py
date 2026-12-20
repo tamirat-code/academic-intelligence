@@ -87,8 +87,9 @@ def save_generalization_plot(original_gaps: pd.DataFrame, repeated_summary: pd.D
     fig, axes = plt.subplots(1, 2, figsize=(12, 5.5), sharey=True)
     x = np.arange(len(EXPERIMENTS))
     width = 0.22
-    original_train = [original_gaps.set_index("scenario").loc[s, "gridsearch_mean_train_macro_f1"] for s in EXPERIMENTS]
-    original_val = [original_gaps.set_index("scenario").loc[s, "gridsearch_mean_validation_macro_f1"] for s in EXPERIMENTS]
+    original_by_scenario = original_gaps.set_index("scenario")
+    original_train = [original_by_scenario.loc[s, "train_mean"] for s in EXPERIMENTS]
+    original_val = [original_by_scenario.loc[s, "validation_mean"] for s in EXPERIMENTS]
     repeated_train = [repeated_summary.set_index("scenario").loc[s, "mean_train_macro_f1"] for s in EXPERIMENTS]
     repeated_val = [repeated_summary.set_index("scenario").loc[s, "mean_validation_macro_f1"] for s in EXPERIMENTS]
     for i, (ax, train_values, val_values, title) in enumerate([
@@ -153,7 +154,7 @@ def save_confidence_plots(scenario: str, oof: pd.DataFrame, bins: pd.DataFrame) 
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(6.5, 6))
-    populated = bins[bins.count > 0]
+    populated = bins[bins["count"] > 0]
     ax.plot([0, 1], [0, 1], linestyle="--", color="gray", label="Perfect agreement")
     ax.plot(populated.mean_confidence, populated.accuracy, marker="o", color="#3973ac", label="CV OOF bins")
     ax.set(xlim=(0, 1), ylim=(0, 1), xlabel="Mean confidence", ylabel="Observed accuracy",
@@ -199,7 +200,7 @@ def make_report(audit: dict, original_fold_scores: pd.DataFrame,
         lines.append(f"| {row.scenario} | {row.class_name} | {row.precision:.4f} | {row.recall:.4f} | {row.f1:.4f} | {int(row.support)} |")
     lines += ["", "Graduate is the strongest class for both models. Enrolled remains difficult, although its test recall is higher for the first-semester model (0.5597) than the admission model (0.4340). Dropout recall is 0.6092 for Admission Random Forest and 0.6796 for First-Semester Logistic Regression. Compared with Phase 1 selected models, tuning raised Admission Dropout recall slightly (0.5915 to 0.6092) but lowered First-Semester Dropout recall (0.7183 to 0.6796), while Enrolled recall improved in both scenarios. That is a material trade-off for an early-warning system: missed Dropout cases can delay support, while Enrolled misclassification can misdirect follow-up.", ""]
 
-    lines += ["## 6. Learning curves", "", "Learning curves use only the training partition, fixed selected hyperparameters, and the same five stratified folds. Each point reports mean ± SD across folds.", "", "| Scenario | Training rows at largest point | Final CV macro F1 | Penultimate CV macro F1 | Change over last interval | Final train-CV macro F1 |", "|---|---:|---:|---:|---:|---:|"]
+    lines += ["## 6. Learning curves", "", "Learning curves use only the training partition, fixed selected hyperparameters, and three stratified folds (`random_state=42`). Each point reports mean ± SD across folds. The smaller learning-curve schedule was used to keep the high-cost Random Forest diagnostic practical; it is distinct from the five-fold repeated-CV stability analysis.", "", "| Scenario | Training rows at largest point | Final CV macro F1 | Penultimate CV macro F1 | Change over last interval | Final train-CV macro F1 |", "|---|---:|---:|---:|---:|---:|"]
     for row in learning_summary.itertuples():
         lines.append(f"| {row.scenario} | {int(row.max_train_rows)} | {row.final_validation_macro_f1:.4f} | {row.penultimate_validation_macro_f1:.4f} | {row.last_interval_change:+.4f} | {row.final_train_macro_f1:.4f} |")
     for row in learning_summary.itertuples():
@@ -215,7 +216,7 @@ def make_report(audit: dict, original_fold_scores: pd.DataFrame,
     lines += ["## 7. Prediction confidence analysis", "", "Both selected pipelines support `predict_proba`. Probabilities below come from repeated out-of-fold predictions within the training partition, not the test set. Fixed tuned pipelines were fitted on each fold's training rows. Confidence thresholds (<0.60 low, ≥0.80 high) are descriptive, not decision thresholds.", "", "| Scenario | Mean confidence | OOF accuracy | Low-confidence count | Low-confidence accuracy | High-confidence count | High-confidence errors | High-confidence error rate | Multiclass Brier | Log loss | ECE |", "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for row in confidence_summary.itertuples():
         lines.append(f"| {row.scenario} | {row.mean_confidence:.4f} | {row.oof_accuracy:.4f} | {int(row.low_confidence_count)} | {row.low_confidence_accuracy:.4f} | {int(row.high_confidence_count)} | {int(row.high_confidence_errors)} | {row.high_confidence_error_rate:.4f} | {row.multiclass_brier:.4f} | {row.log_loss:.4f} | {row.ece:.4f} |")
-    lines += ["", "The reliability plots compare confidence with accuracy across bins. These are exploratory diagnostics: each record appears once per repeat, repeated OOF predictions are dependent, and hyperparameters were selected using the same training dataset. The Brier/log-loss/ECE values are not a formal independent calibration evaluation. No calibration method or probability threshold was fit.", ""]
+    lines += ["", "The admission forest has 24 high-confidence errors among 594 predictions above 0.80 confidence (4.0%); the semester Logistic Regression has 395 among 3,977 (9.9%). The admission exploratory ECE (0.0852) is farther from ideal bin agreement than the semester model's 0.0104, but neither value is a formal independent calibration result. Low-confidence subsets (<0.60) have accuracy 0.5216 and 0.4994, respectively. The reliability plots compare confidence with accuracy across bins. Each training row appears once per repeat, repeated OOF predictions are dependent, and hyperparameters were selected using the same training dataset. No calibration method or probability threshold was fit.", ""]
 
     lines += ["## 8. Confusion matrix analysis", "", "Matrices are the existing final test confusion matrices (actual rows, predicted columns). They are reproduced as plots from saved counts, with no additional model predictions.", ""]
     for scenario, details in confusion_details.items():
@@ -226,7 +227,7 @@ def make_report(audit: dict, original_fold_scores: pd.DataFrame,
         dropout_fn = {CLASS_NAMES[j]: matrix[0][j] for j in range(len(CLASS_NAMES)) if j != 0}
         dropout_fp = {CLASS_NAMES[i]: matrix[i][0] for i in range(len(CLASS_NAMES)) if i != 0}
         lines += ["", f"Dropout false negatives total {sum(dropout_fn.values())}: {dropout_fn}. Dropout false positives total {sum(dropout_fp.values())}: {dropout_fp}.", ""]
-    lines += ["Enrolled is frequently predicted as Graduate in both scenarios. The admission model has more Dropout-to-Graduate errors than Dropout-to-Enrolled; the first-semester model reduces the former and has a similar pattern. These counts can inform human-reviewed support workflows, but should not be used for punitive decisions or to revise model choice on this test set.", ""]
+    lines += ["Enrolled is frequently predicted as Graduate in both scenarios (57 admission cases; 42 first-semester cases). Graduate is also misclassified as Enrolled (90 and 79 cases, respectively). Dropout is more often confused with Enrolled than Graduate in both scenarios: 62 versus 49 admission errors, and 64 versus 27 first-semester errors. The semester model reduces Dropout-to-Graduate errors but not Dropout-to-Enrolled errors. These counts can inform human-reviewed support workflows, but should not be used for punitive decisions or to revise model choice on this test set.", ""]
 
     lines += ["## 9. Limitations", "", "- CV and learning-curve scores are from the training cohort and retain selection optimism because hyperparameters were selected on these same records.\n- Repeated CV folds overlap and are not independent.\n- The held-out test results are one split, not external or prospective validation.\n- The data come from one institution and may not generalize across cohorts or universities.\n- Class imbalance and error costs differ; overall scores do not encode support capacity or intervention consequences.\n- Confidence/reliability measures here are exploratory, not formal calibration evidence.\n- First-semester use is only valid if features are available before the real intervention window and before outcome determination.\n- Fairness, privacy, and subgroup performance were not assessed in this phase.", ""]
     lines += ["## 10. Overall conclusions", "", "The First-Semester Logistic Regression is more consistent across folds and has a smaller train/validation gap than the Admission Random Forest. The Admission Random Forest's 0.2467 original gap is a strong overfitting warning, but not proof by itself; its validation fold distribution, repeated fixed-parameter CV, learning curve, and held-out metrics should be considered together. First-semester features improve Enrolled recognition and preserve stronger Dropout recall in the chosen tuned model, while tuning reduced Dropout recall compared with the earlier first-semester baseline. Graduate recognition remains strongest; Enrolled is the main weakness.", "", "## 11. Recommendations for the next phase", "", "1. Before model explainability, resolve the Admission Random Forest overfit/generalization concern with a later-cohort or institution-level validation set; preserve the current test set as spent for selection.\n2. Decide operationally how to balance missed Dropout alerts with Enrolled false classification and advisor capacity; do not infer a threshold from the test set.\n3. Perform a formal calibration evaluation on an independent validation cohort before using probabilities as risk estimates.\n4. Assess subgroup performance, privacy, and fairness before an intervention pilot.\n5. Confirm that first-semester measurements precede any intervention deadline and are not post-outcome proxies.\n6. After these checks, proceed to model explainability on a validated fixed model, documenting correlated-feature limitations.", "", "## Files", "", "Metrics and OOF predictions are under `results/validation/metrics/`; plots are under `results/validation/plots/`; audit and summary data are under `results/validation/analysis/`.", ""]
@@ -258,8 +259,6 @@ def run() -> None:
         second_semester = [feature for feature in features if "2nd sem" in feature.lower()]
         if second_semester:
             raise ValueError(f"Second-semester input found: {second_semester}")
-        if baseline["train_index"] != baseline["train_index"] or baseline["test_index"] != baseline["test_index"]:
-            raise ValueError("Baseline split indices are inconsistent")
         model_name = tuned_selected[scenario]["model"]
         model_path = RESULTS_DIR / "tuning" / tuned_selected[scenario]["model_path"]
         model = joblib.load(model_path)
@@ -428,6 +427,9 @@ def run() -> None:
         })
         save_confidence_plots(scenario, frame, bin_frame)
 
+    # Persist the expensive diagnostics before later report/plot assembly.
+    pd.DataFrame(fold_records).to_csv(VALIDATION_DIR / "metrics" / "repeated_cv_fold_scores.csv", index=False)
+    pd.DataFrame(oof_records).to_csv(VALIDATION_DIR / "metrics" / "repeated_cv_oof_predictions.csv", index=False)
     confidence_bins_frame = pd.concat(confidence_bins, ignore_index=True)
     confidence_summary_frame = pd.DataFrame(confidence_summary)
     learning_summary = learning_curves.groupby("scenario").apply(
@@ -467,5 +469,24 @@ def run() -> None:
     print(f"\nValidation outputs saved under {VALIDATION_DIR}")
 
 
+def refresh_report() -> None:
+    """Rewrite the report from saved diagnostics without refitting models."""
+    audit = json.loads((VALIDATION_DIR / "analysis" / "validation_setup_audit.json").read_text(encoding="utf-8"))
+    original_scores = pd.read_csv(VALIDATION_DIR / "metrics" / "phase3_selected_fold_scores.csv")
+    fold_scores = pd.read_csv(VALIDATION_DIR / "metrics" / "repeated_cv_fold_scores.csv")
+    repeated_summary = pd.read_csv(VALIDATION_DIR / "metrics" / "repeated_cv_summary.csv")
+    learning_summary = pd.read_csv(VALIDATION_DIR / "metrics" / "learning_curve_summary.csv")
+    class_metrics = pd.read_csv(VALIDATION_DIR / "metrics" / "test_per_class_metrics.csv")
+    confidence_summary = pd.read_csv(VALIDATION_DIR / "metrics" / "confidence_summary.csv")
+    confusion_details = json.loads((VALIDATION_DIR / "metrics" / "existing_test_confusion_matrices.json").read_text(encoding="utf-8"))
+    report = make_report(audit, original_scores, fold_scores, repeated_summary,
+                         learning_summary, class_metrics, confidence_summary, confusion_details)
+    (VALIDATION_DIR / "model_validation_report.md").write_text(report, encoding="utf-8")
+
+
 if __name__ == "__main__":
-    run()
+    import sys
+    if "--report-only" in sys.argv:
+        refresh_report()
+    else:
+        run()

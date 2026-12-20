@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "class_order": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "matrix": [
+      [
+        173,
+        62,
+        49
+      ],
+      [
+        33,
+        69,
+        57
+      ],
+      [
+        69,
+        90,
+        283
+      ]
+    ]
+  },
+  "first_semester": {
+    "class_order": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "matrix": [
+      [
+        193,
+        64,
+        27
+      ],
+      [
+        28,
+        89,
+        42
+      ],
+      [
+        26,
+        79,
+        337
+      ]
+    ]
+  }
+}
