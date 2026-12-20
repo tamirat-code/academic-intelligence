@@ -33,6 +33,14 @@ class LoadedModel:
     artifact_sha256: str
 
     def metadata(self) -> dict[str, Any]:
+        preprocessor = self.pipeline.named_steps["preprocessor"]
+        categorical_transformer = preprocessor.named_transformers_["categorical"]
+        encoder = categorical_transformer.named_steps["onehot"]
+        categorical_features = preprocessor.transformers_[1][2]
+        categorical_options = {
+            feature: [value.item() if hasattr(value, "item") else value for value in categories]
+            for feature, categories in zip(categorical_features, encoder.categories_, strict=True)
+        }
         return {
             "scenario": self.artifact.scenario,
             "model_name": self.artifact.name,
@@ -41,6 +49,7 @@ class LoadedModel:
             "artifact_sha256": self.artifact_sha256,
             "feature_count": len(self.features),
             "feature_names": list(self.features),
+            "categorical_options": categorical_options,
             "classes": list(CLASS_NAMES),
             "probabilities_calibrated": False,
             "scikit_learn_version": sklearn.__version__,

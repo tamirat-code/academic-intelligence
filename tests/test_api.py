@@ -141,6 +141,10 @@ def test_models_endpoint_reports_paths_as_hash_identifiers_and_feature_names(cli
     assert models["first_semester"]["feature_count"] == 30
     assert models["admission"]["classes"] == list(CLASS_NAMES)
     assert models["admission"]["artifact_sha256"] == MODEL_ARTIFACTS["admission"].sha256
+    assert models["admission"]["categorical_options"]["Course"] == [
+        33, 171, 8014, 9003, 9070, 9085, 9119, 9130, 9147, 9238,
+        9254, 9500, 9556, 9670, 9773, 9853, 9991,
+    ]
     assert models["first_semester"]["probabilities_calibrated"] is False
 
 

@@ -1,0 +1,14 @@
+# Python runtime files
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local environment and frontend build outputs
+.env
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Notebook/editor temporary files
+.ipynb_checkpoints/
+.DS_Store

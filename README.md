@@ -18,6 +18,10 @@ Both scenarios use the same stratified 80/20 split (`random_state=42`): 3,539 tr
 
 The holdout results are existing, one-time results, not fresh evaluations or selection criteria. Neither model is production-ready. Read [the final comparison](results/final_comparison/final_model_comparison_report.md) for the class trade-offs, validation limits, and recommendations.
 
+## Local research interface
+
+The React frontend and FastAPI backend are documented in [docs/frontend.md](docs/frontend.md) and [docs/api_backend.md](docs/api_backend.md). Start the API and frontend separately for local use. The interface uses the saved pipelines, does not retrain models, and must not be used for automated high-stakes student decisions.
+
 ## Project structure
 
 The tree includes project source, notebooks, docs, data, and saved results. It omits the Git internals, local virtual environment, Python bytecode caches, and generated notebook checkpoint copies.

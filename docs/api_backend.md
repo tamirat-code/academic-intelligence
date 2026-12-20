@@ -37,14 +37,14 @@ At application lifespan startup, the registry checks the artifact's existence an
 | Admission | `results/tuning/admission/models/selected_model.joblib` | Tuned Random Forest | 24 | `3d493ee197552fd848d589676b2d955ff64c206510e9a5ff6cc2c653d06b78d6` |
 | First semester | `results/tuning/first_semester/models/selected_model.joblib` | Tuned Logistic Regression | 30 | `628e17bce25945fea80c4edaadc2adea3d8bd9d7ad178ca54aa3742580b44a6e` |
 
-The model artifact ID returned by the API is the first 16 characters of its verified SHA-256. The runtime is pinned to the artifact's recorded scikit-learn 1.10.0 version. Class order is `Dropout`, `Enrolled`, `Graduate`.
+The model artifact ID returned by the API is the first 16 characters of its verified SHA-256. The runtime is pinned to the artifact's recorded scikit-learn 1.10.0 version. Class order is `Dropout`, `Enrolled`, `Graduate`. `GET /api/v1/models` also exposes `categorical_options` directly from each loaded pipeline's fitted one-hot encoder; the frontend uses those values for dropdowns rather than maintaining a separate list.
 
 ## Endpoints
 
 | Method and path | Purpose |
 |---|---|
 | `GET /health` | Readiness status and whether both models loaded |
-| `GET /api/v1/models` | Model names, artifact IDs/hashes, feature lists, class order, and runtime version |
+| `GET /api/v1/models` | Model names, artifact IDs/hashes, feature lists, trained categorical codes, class order, and runtime version |
 | `POST /api/v1/predict/admission` | Prediction from exactly the 24 admission-time fields |
 | `POST /api/v1/predict/first-semester` | Prediction from exactly the admission fields plus six first-semester fields |
 

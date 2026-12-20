@@ -21,6 +21,7 @@ class ModelMetadata(BaseModel):
     artifact_sha256: str
     feature_count: int
     feature_names: list[str]
+    categorical_options: dict[str, list[int | float]]
     classes: list[Outcome]
     probabilities_calibrated: Literal[False]
     scikit_learn_version: str
