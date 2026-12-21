@@ -5,7 +5,7 @@ import PredictionForm from '../components/PredictionForm';
 import { FORM_CONFIG } from '../config/formFields';
 
 export default function PredictionPage({ scenario }) {
-  const { models, modelLoading, modelError, apiState, refreshModels, runPrediction } = useOutletContext();
+  const { models, modelLoading, modelError, apiState, refreshModels, runPrediction, user } = useOutletContext();
   const navigate = useNavigate();
   const config = FORM_CONFIG[scenario];
   const metadata = models?.find((item) => item.scenario === scenario);

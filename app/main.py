@@ -10,8 +10,11 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.routes import router
+from app.api.auth_routes import router as auth_router
+from app.api.platform_routes import router as platform_router
 from app.core.config import get_settings
 from app.core.model_registry import load_model_registry
+from app.db.database import verify_database_connection
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
 logger = logging.getLogger(__name__)
@@ -22,12 +25,13 @@ settings = get_settings()
 async def lifespan(application: FastAPI) -> AsyncIterator[None]:
     """Load and verify both trusted artifacts once before serving requests."""
     try:
-        application.state.model_registry = load_model_registry()
+        verify_database_connection()
+        if getattr(application.state, "model_registry", None) is None:
+            application.state.model_registry = load_model_registry()
     except Exception:
         logger.exception("Model startup verification failed; application will not serve requests")
         raise
     yield
-    application.state.model_registry = None
 
 
 app = FastAPI(
@@ -50,4 +54,6 @@ if settings.cors_allowed_origins:
         allow_headers=["Content-Type", "Authorization"],
     )
 app.include_router(router)
+app.include_router(auth_router)
+app.include_router(platform_router)
 

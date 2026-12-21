@@ -1,6 +1,8 @@
+import { useEffect, useState } from 'react';
 import { ArrowDownRight, ArrowRight, BookOpenText, Clock3, Layers3, ShieldAlert, Sparkles } from 'lucide-react';
 import { Link, useOutletContext } from 'react-router-dom';
 import MetricComparison from '../components/MetricComparison';
+import { getAnalytics, getWorkspaceSummary } from '../api/client';
 
 const outcomeTone = { Dropout: 'session-dropout', Enrolled: 'session-enrolled', Graduate: 'session-graduate' };
 
@@ -30,7 +32,13 @@ const pathways = [
 ];
 
 export default function DashboardPage() {
-  const { sessionAssessments = [] } = useOutletContext();
+  const { sessionAssessments = [], user } = useOutletContext();
+  const [summary, setSummary] = useState(null);
+  useEffect(() => {
+    if (!user) return;
+    const loader = user.role === 'administrator' ? getAnalytics() : getWorkspaceSummary();
+    loader.then(setSummary).catch(() => setSummary(null));
+  }, [user]);
   return (
     <div className="page-content">
       <div className="page-topline"><span>RESEARCH WORKSPACE</span><span className="topline-rule" /><span>UCI DATASET 697</span></div>
@@ -39,7 +47,7 @@ export default function DashboardPage() {
           <div className="eyebrow-row"><span className="eyebrow-mark" /> ACADEMIC SUPPORT DECISION ASSISTANT</div>
           <h1>Make informed academic<br /><em>support assessments.</em></h1>
           <p className="hero-description">Explore student academic profiles through two prediction windows and review the results with appropriate human oversight.</p>
-          <div className="hero-actions"><Link className="button button-primary" to="/predict/admission">Start a student assessment <ArrowRight size={16} /></Link><Link className="button button-text" to="/about">Review the methodology <ArrowDownRight size={16} /></Link></div>
+          <div className="hero-actions"><Link className="button button-primary" to="/students">Manage student profiles <ArrowRight size={16} /></Link><Link className="button button-text" to="/assessment/new">Create assessment <ArrowDownRight size={16} /></Link></div>
           <div className="hero-note"><ShieldAlert size={16} /><span>Research prototype · Independent human assessment required</span></div>
         </div>
         <div className="hero-visual" aria-label="Illustration of signals being reviewed across two academic time points">
@@ -55,6 +63,8 @@ export default function DashboardPage() {
           <div className="visual-annotation"><Sparkles size={14} /> Human judgment stays central</div>
         </div>
       </section>
+
+      <section className="metric-grid dashboard-metrics" aria-label="Workspace record counts"><article className="metric-card"><span>Student profiles</span><strong>{summary?.total_students ?? '—'}</strong></article><article className="metric-card"><span>Saved assessments</span><strong>{summary?.assessment_count ?? '—'}</strong></article>{user?.role === 'administrator' && Object.entries(summary?.prediction_distribution || {}).map(([label, count]) => <article className="metric-card" key={label}><span>Predicted {label}</span><strong>{count}</strong></article>)}</section>
 
       {sessionAssessments.length > 0 && <section className="session-panel" aria-labelledby="session-title">
         <div className="section-heading-row"><div><p className="eyebrow">CURRENT BROWSER SESSION</p><h2 id="session-title">Recent assessment results</h2></div><span className="session-privacy">Not saved after this session</span></div>
@@ -93,7 +103,7 @@ export default function DashboardPage() {
       <details className="research-details"><summary><div><p className="eyebrow">RESEARCH EVIDENCE</p><strong>Model performance and methodology</strong><span>Verified saved results · UCI dataset 697</span></div><span className="research-expand">View details</span></summary><div className="research-details-body"><MetricComparison /><div className="research-links"><span>Explore the dataset, evaluation process, model validation, and explainability notes.</span><Link className="inline-link" to="/about">Open methodology <ArrowRight size={15} /></Link></div></div></details>
 
       <div className="dashboard-disclaimer"><BookOpenText size={17} /><p><strong>Research prototype, not an operational risk system.</strong> These models are not independently validated for advising. Do not use model output as a student-risk determination or as the basis for automated decisions.</p></div>
-      <footer className="page-footer"><span>Student Academic Intelligence</span><span>Research interface · No student records are saved by this frontend</span></footer>
+      <footer className="page-footer"><span>Student Academic Intelligence</span><span>Research prototype · Student records are stored in the local SQLite workspace</span></footer>
     </div>
   );
 }

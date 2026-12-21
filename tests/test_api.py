@@ -11,6 +11,8 @@ from app.core.config import MODEL_ARTIFACTS
 from app.core.model_registry import LoadedModel, ModelLoadError, load_model_registry
 import app.main as main_module
 from app.main import app
+from app.db.database import get_engine
+from app.db.models import Base
 from app.schemas.requests import AdmissionRequest
 from app.services.prediction import make_prediction
 from student_performance.config import ADMISSION_FEATURES, CLASS_NAMES, FIRST_SEMESTER_FEATURES
@@ -63,7 +65,14 @@ def first_semester_payload() -> dict:
 class LocalASGIClient:
     """Synchronous test facade around HTTPX's async in-process ASGI transport."""
 
+    token: str | None = None
+
     def _request(self, method: str, url: str, **kwargs):
+        headers = dict(kwargs.pop("headers", {}))
+        if self.token and "Authorization" not in headers:
+            headers["Authorization"] = f"Bearer {self.token}"
+        if headers:
+            kwargs["headers"] = headers
         async def send():
             # Entering the explicit app lifespan verifies startup/model loading.
             async with app.router.lifespan_context(app):
@@ -84,11 +93,21 @@ class LocalASGIClient:
 
 
 @pytest.fixture
-def client():
-    return LocalASGIClient()
+def client(postgres_database, monkeypatch):
+    monkeypatch.setenv("BOOTSTRAP_ADMIN_TOKEN", "api-tests-one-time-token-2026-long")
+    Base.metadata.create_all(get_engine())
+    test_client = LocalASGIClient()
+    response = test_client.post("/api/v1/auth/bootstrap", json={
+        "bootstrap_token": "api-tests-one-time-token-2026-long",
+        "username": "api_test_admin",
+        "password": "api test administrator password 2026",
+    })
+    assert response.status_code == 201, response.text
+    test_client.token = response.json()["access_token"]
+    return test_client
 
 
-def test_application_lifespan_loads_models_once(monkeypatch):
+def test_application_lifespan_loads_models_once(monkeypatch, postgres_database):
     original = main_module.load_model_registry
     calls = []
 

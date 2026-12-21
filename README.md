@@ -502,3 +502,39 @@ PYTHONPATH=src python -m student_performance.train
 - [Limitations and future work](docs/limitations_and_future_work.md)
 - [FastAPI backend and endpoints](docs/api_backend.md)
 
+# Student Academic Intelligence
+
+Research prototype for student outcome prediction and advisor workflow exploration. The saved admission Random Forest and first-semester Logistic Regression are research candidates, not validated decision systems. Predictions must not drive automated high-stakes actions.
+
+## Local application
+
+Install dependencies using the repository instructions in `docs/api_backend.md`. To start the API, configure a one-time bootstrap secret and run:
+
+```bash
+export BOOTSTRAP_ADMIN_TOKEN="use-a-long-random-local-secret"
+export CORS_ALLOWED_ORIGINS="http://127.0.0.1:5173,http://localhost:5173"
+PYTHONPATH=src .venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+In another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev -- --host 127.0.0.1 --port 5173
+```
+
+The application database is PostgreSQL. See [the database setup guide](docs/database_setup.md) for installation, credentials, schema migrations, and preserving records from the legacy SQLite database. Open <http://127.0.0.1:8000/docs> and call `POST /api/v1/auth/bootstrap` once using the configured token to create the first administrator. Sign in at <http://127.0.0.1:5173>. The administrator can then create advisor accounts under Settings.
+
+The workspace currently supports student references and academic profiles, saved model assessments, advisor notes, cohorts, admin aggregate analytics, CSV batch prediction, and assessment CSV export. Batch results are not automatically saved as student assessments. Use only synthetic or institution-approved data.
+
+## Tests
+
+```bash
+TEST_DATABASE_URL="postgresql+psycopg://student_ai:password@localhost:5432/student_academic_intelligence_test" \
+ALEMBIC_TEST_DATABASE_URL="postgresql+psycopg://student_ai:password@localhost:5432/student_academic_intelligence_migrations_test" \
+PYTHONPATH=src .venv/bin/pytest -q
+cd frontend && npm run lint && npm test && npm run build
+```
+
+The project has not been approved for public deployment or production student decision use. See [API and workspace documentation](docs/api_backend.md) and [limitations](docs/limitations_and_future_work.md).

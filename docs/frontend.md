@@ -10,7 +10,8 @@ Terminal 1, from the repository root:
 
 ```bash
 source .venv/bin/activate
-PYTHONPATH=src CORS_ALLOWED_ORIGINS="http://127.0.0.1:5173,http://localhost:5173" python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+PYTHONPATH=src .venv/bin/alembic upgrade head
+PYTHONPATH=src CORS_ALLOWED_ORIGINS="http://127.0.0.1:5173,http://localhost:5173" .venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
 Terminal 2:
@@ -50,12 +51,14 @@ The unit tests use synthetic metadata and responses. The Playwright end-to-end s
 
 ## Limitations
 
-The code values have no descriptive labels, the returned class probabilities are uncalibrated, and these models are research candidates rather than production services. The frontend does not authenticate users, store submissions, or make consequential decisions. See [limitations_and_future_work.md](limitations_and_future_work.md) and [api_backend.md](api_backend.md).
+The code values have no descriptive labels, the returned class probabilities are uncalibrated, and these models are research candidates rather than production services. The workspace authenticates advisors and administrators and stores student references, profiles, assessments, and notes in PostgreSQL. Review access and retention policy before entering real student information. See [database_setup.md](database_setup.md), [limitations_and_future_work.md](limitations_and_future_work.md), and [api_backend.md](api_backend.md).
 
 For backend-only tests, from the repository root run:
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m pytest -q
+TEST_DATABASE_URL="postgresql+psycopg://student_ai:password@localhost:5432/student_academic_intelligence_test" \
+ALEMBIC_TEST_DATABASE_URL="postgresql+psycopg://student_ai:password@localhost:5432/student_academic_intelligence_migrations_test" \
+PYTHONPATH=src .venv/bin/pytest -q
 ```
 
-The Playwright suite owns local ports `8000` and `5173`; stop other local API/frontend processes before running it.
+The Playwright suite owns local ports `18000` and `15173`. Set `E2E_DATABASE_URL` to a separate disposable PostgreSQL database before running it; the suite applies migrations and adds test records there. See [database_setup.md](database_setup.md) for the database setup.

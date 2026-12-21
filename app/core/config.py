@@ -6,7 +6,13 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+# Load local development settings for both the API and CLI tools such as Alembic.
+# Existing shell variables take precedence over values in the file.
+load_dotenv(PROJECT_ROOT / ".env", override=False)
 
 
 @dataclass(frozen=True)
@@ -39,6 +45,8 @@ MODEL_ARTIFACTS = {
 @dataclass(frozen=True)
 class Settings:
     cors_allowed_origins: tuple[str, ...]
+    database_url: str
+    session_ttl_hours: int
 
 
 def get_settings() -> Settings:
@@ -47,5 +55,10 @@ def get_settings() -> Settings:
         "http://localhost:5173,http://127.0.0.1:5173",
     )
     origins = tuple(origin.strip() for origin in raw_origins.split(",") if origin.strip())
-    return Settings(cors_allowed_origins=origins)
+    database_url = os.getenv("DATABASE_URL", "").strip()
+    return Settings(
+        cors_allowed_origins=origins,
+        database_url=database_url,
+        session_ttl_hours=max(1, int(os.getenv("SESSION_TTL_HOURS", "12"))),
+    )
 
